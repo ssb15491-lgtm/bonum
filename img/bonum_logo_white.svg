@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="88 73 390 390" role="img" aria-label="본움 Rehabilitation &amp; Athlete Training Center">
+  <g fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="butt" stroke-linejoin="miter">
+    <!-- 외곽 원: 왼쪽 가로줄·오른쪽 가로줄이 지나가는 자리에 틈 -->
+    <path d="M 107.2 240 A 178 178 0 1 1 460.2 285"/>
+    <path d="M 453.8 318 A 178 178 0 0 1 105.8 285"/>
+    <!-- ㅂ -->
+    <path d="M 178 172 V 228 H 262 V 172 M 178 205 H 262"/>
+    <!-- ㅂ 기둥 -->
+    <path d="M 220 228 V 262"/>
+    <!-- 가로줄 (원 밖까지) -->
+    <path d="M 98 262 H 330"/>
+    <!-- ㅇ -->
+    <circle cx="357" cy="262" r="27"/>
+    <!-- ㄴ + 오른쪽 가로줄 -->
+    <path d="M 178 262 V 298 H 468"/>
+    <!-- 움 기둥 + ㅁ -->
+    <path d="M 354 298 V 342"/>
+    <rect x="316" y="342" width="76" height="68" rx="3"/>
+  </g>
+  <g fill="#ffffff" font-family="'Pretendard Variable',Pretendard,'Arial Narrow',Arial,sans-serif" font-weight="800" font-size="13.5" letter-spacing="-0.2">
+    <text x="166" y="360">REHABILITATION</text>
+    <text x="166" y="376">&amp; ATHLETE</text>
+    <text x="166" y="392">TRAINING CENTER</text>
+  </g>
+</svg>

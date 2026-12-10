@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ssb15491-lgtm.github.io/bonum/sitemap.xml
