@@ -339,6 +339,67 @@ nav ul li a.on:after{content:"";position:absolute;left:0;right:0;bottom:12px;hei
   .morebar .btn{width:100%}
   .eqlinks a{padding:13px 14px}
 }
+
+/* purpose (2026-12-10) */
+#purpose{margin-top:72px}
+.plead{max-width:none}
+.plead+.plead{margin-top:10px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.role{border:1px solid var(--line);border-radius:18px;padding:30px 30px;background:#fff}
+.role.me{background:var(--brand);border-color:var(--brand);color:#fff}
+.role .eb{font-size:12px}
+.role.me .eb{color:#b9cdf5}
+.role h3{font-size:22px;font-weight:850;color:var(--brand);margin:8px 0 12px;letter-spacing:-.5px}
+.role.me h3{color:#fff}
+.role ul{list-style:none;display:grid;gap:6px;font-size:16px}
+.role li:before{content:"·";color:var(--accent);font-weight:900;margin-right:8px}
+.role.me li:before{color:#b9cdf5}
+.rnote{margin-top:16px;border-left:4px solid var(--accent);background:#fff;border-radius:0 12px 12px 0;padding:16px 22px;font-size:15px}
+@media (max-width:900px){.roles{grid-template-columns:1fr}#purpose{margin-top:56px}}
+@media (max-width:760px){.plead br{display:none}}
+@media (max-width:520px){.role{padding:22px 20px}.role h3{font-size:20px}}
+
+
+/* 5-step flow (2026-12-10) */
+h2{text-wrap:balance}
+.cont{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:40px}
+.cont li{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 22px;min-height:128px}
+.cont li:not(:last-child):after{content:"";position:absolute;right:-14px;top:50%;width:14px;height:2px;background:var(--accent);z-index:1}
+.cont li:not(:last-child):before{content:"";position:absolute;right:-15px;top:50%;width:7px;height:7px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);transform:translateY(-50%) rotate(45deg);z-index:1}
+.cont em{font-style:normal;font-size:12px;font-weight:800;letter-spacing:1px;color:var(--accent)}
+.cont b{display:block;font-size:19px;font-weight:850;color:var(--brand);margin:6px 0 2px;letter-spacing:-.4px}
+.cont span{font-size:14px;color:var(--sub)}
+.cont li.goal{background:#eef3fc;border:2px solid var(--brand)}
+.cont li.goal em{color:var(--brand)}.cont li.goal b{color:var(--brand)}.cont li.goal span{color:var(--ink);font-weight:600}
+.cnote{margin-top:14px;font-size:14px;color:var(--sub)}
+#program .cont+.cnote+.cards{margin-top:28px}
+@media (max-width:900px){
+  .cont{grid-template-columns:1fr;gap:12px}
+  .cont li{display:grid;grid-template-columns:76px 1fr;gap:0 10px;align-items:baseline;padding:16px 18px}
+  .cont li span{grid-column:2}
+  .cont{gap:10px}
+  .cont li{padding:12px 16px;grid-template-columns:70px 1fr auto}
+  .cont li b{font-size:16px;margin:0}
+  .cont li span{grid-column:3;font-size:13px;text-align:right}
+  .cont li:not(:last-child):after{right:auto;left:50%;top:auto;bottom:-12px;width:2px;height:12px}
+  .cont li:not(:last-child):before{right:auto;left:50%;top:auto;bottom:-13px;transform:translateX(-50%) rotate(135deg)}
+}
+
+/* type polish (2026-12-10) */
+p,li,dd,.lead,figcaption,.cap-note,.note,small,summary{text-wrap:pretty}
+h1,h3{text-wrap:balance}
+h2 .ln{display:inline-block;text-wrap:balance}
+@media (max-width:900px){.cont li{min-height:0}}
+@media (max-width:520px){
+  h2{font-size:26px;line-height:1.34;letter-spacing:-.8px}
+  .lead{line-height:1.72}
+  .cont li{padding:12px 14px;grid-template-columns:62px 1fr auto}
+  .cont li b,.cont li span{white-space:nowrap}
+  .cont li.goal{border-width:2px}
+  .offer li{align-items:flex-start}
+  .offer li span{flex:none;margin-top:2px}
+  .rpt-hd span{display:block}
+}
 </style>
 </head>
 <body>
@@ -352,10 +413,10 @@ nav ul li a.on:after{content:"";position:absolute;left:0;right:0;bottom:12px;hei
 <header class="hero">
   <video class="bgv" src="video/hero.mp4" poster="img/hero.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
   <div class="wrap">
-  <div class="eb">ATHLETE &amp; YOUTH TRAINING · WONJU</div>
+  <div class="eb">BONUM ATHLETE TRAINING CENTER · WONJU</div>
   <div class="bar"></div>
-  <h1>선수의 몸,<br><em>감이 아닌 데이터</em>로 관리합니다</h1>
-  <p>엘리트 선수부터 성장기 유소년까지 측정하고, 설계하고, 단계별로 훈련합니다. 특히 <b>유소년 선수는 전문 프로그램</b>으로 지도하며, <b>선수 출신 트레이너</b>가 직접 봅니다.</p>
+  <h1>훈련을 감당하는 몸,<br><em>경기력을 발휘하는 몸.</em></h1>
+  <p><b>유소년 선수 전문 스포츠과학 기반 트레이닝센터</b><br>부상 회복부터 본훈련 복귀, 경기 준비까지.</p>
   <div class="btns"><a class="btn p" href="#team">팀 협약 · 첫 1회 무료 신청</a><a class="btn o" href="#teams">함께한 팀 보기</a></div>
 </div></header>
 
@@ -368,9 +429,21 @@ nav ul li a.on:after{content:"";position:absolute;left:0;right:0;bottom:12px;hei
   </div>
 </div>
 
+<section id="purpose" class="tint"><div class="wrap">
+  <div class="eb">OUR PURPOSE</div>
+  <h2><span class="ln">본움의 트레이닝이</span><br><span class="ln">지향하는 곳은 경기장입니다.</span></h2>
+  <p class="lead plead">본움은 보여주기 위한 고강도 훈련보다, <br>성장기 선수에게 필요한 신체적 역량을 갖추는 훈련을 지향합니다.</p>
+  <p class="lead plead">부상에서 회복하고, 본훈련의 반복적인 부하를 감당하며, <br>경기장에서 자신의 기량을 최적의 상태로 발휘할 수 있도록 지원합니다.</p>
+  <div class="roles">
+    <div class="role"><div class="eb">TEAM COACH</div><h3>감독 · 지도자</h3><ul><li>기술 · 전술 및 팀 훈련</li><li>경기 운영과 선수 육성</li></ul></div>
+    <div class="role me"><div class="eb">BONUM</div><h3>본움 · 선수트레이닝</h3><ul><li>신체 평가와 재활 · 케어</li><li>부하 적응 및 피지컬 트레이닝</li><li>훈련 · 경기 복귀 준비와 컨디셔닝</li></ul></div>
+  </div>
+  <p class="rnote">선수의 상태와 팀 훈련 계획을 함께 고려하며, 필요할 때 의료진 · 감독 · 학부모와 정보를 공유합니다.</p>
+</div></section>
+
 <section id="why"><div class="wrap">
   <div class="eb">PAIN POINT</div>
-  <h2>감독님 · 코치님 · 학부모님,<br>혹시 이런 고민 안고 계시지 않나요?</h2>
+  <h2><span class="ln">감독님 · 코치님 · 학부모님,</span><br><span class="ln">혹시 이런 고민 안고 계시지 않나요?</span></h2>
   <p class="lead">팀 지도자와 학부모님을 만나며 자주 듣는 고민입니다.</p>
   <div class="pains">
     <div class="pain"><div class="eb">PAIN 01</div><h3>선수마다 부족한 부분이 다릅니다</h3><p>같은 체력 훈련을 모두에게 시키면, 누군가에게는 부족하고 누군가에게는 넘칩니다.</p></div>
@@ -390,7 +463,9 @@ nav ul li a.on:after{content:"";position:absolute;left:0;right:0;bottom:12px;hei
 
 <section id="program" class="tint"><div class="wrap">
   <div class="eb">PROGRAM</div>
-  <h2>측정부터 회복까지,<br>선수에게 필요한 훈련을 한 곳에서</h2>
+  <h2><span class="ln">측정부터 회복까지,</span><br><span class="ln">선수에게 필요한 훈련을 한 곳에서</span></h2>
+  <ol class="cont"><li><em>STEP 01</em><b>평가</b><span>신체 상태 파악</span></li><li><em>STEP 02</em><b>재활 · 케어</b><span>기능 회복 지원</span></li><li><em>STEP 03</em><b>부하 적응</b><span>본훈련 준비</span></li><li><em>STEP 04</em><b>피지컬 트레이닝</b><span>종목별 신체 역량</span></li><li class="goal"><em>STEP 05</em><b>경기 준비</b><span>컨디션 최적화</span></li></ol>
+  <p class="cnote">선수의 상태에 맞는 단계부터 시작하며, 아래 프로그램을 단계에 맞게 조합합니다.</p>
   <div class="cards">
     <a class="card" href="programs.html#p1"><div class="no">01 · ASSESSMENT</div><h3>선수 피지컬 및 재활 평가</h3><p>스포츠과학 장비로 근력 · 점프 · 균형 · 스피드와 부상 후 회복 수준을 확인합니다.</p><span class="more">자세히 보기 →</span></a>
     <a class="card" href="programs.html#p2"><div class="no">02 · REHABILITATION</div><h3>선수 재활 및 케어</h3><p>부상 이후 저하된 기능을 단계별로 회복합니다. 패시브 스트레칭 컨디셔닝 포함.</p><span class="more">자세히 보기 →</span></a>
@@ -404,10 +479,10 @@ nav ul li a.on:after{content:"";position:absolute;left:0;right:0;bottom:12px;hei
 </div></section>
 
 <section id="data"><div class="wrap split">
-  <div><div class="photo" style="aspect-ratio:864/1214"><video class="fpv" src="video/vald_graph.mp4" poster="img/vald_graph.jpg" autoplay muted loop playsinline preload="metadata" aria-label="VALD 반동 점프 측정 화면의 힘-시간 그래프"></video><div class="tag">VALD · LIVE DATA</div></div><p class="cap-note">실제 측정 화면 · 반동 점프(Countermovement Jump) 힘-시간 그래프</p></div>
+  <div><div class="photo" style="aspect-ratio:864/1214"><video class="fpv" src="video/vald_graph.mp4" poster="img/vald_graph.jpg" autoplay muted loop playsinline preload="metadata" aria-label="VALD 반동 점프 측정 화면의 힘-시간 그래프"></video><div class="tag">VALD · LIVE DATA</div></div><p class="cap-note">실제 측정 화면 · 반동 점프(Countermovement Jump) <span style="white-space:nowrap">힘-시간 그래프</span></p></div>
   <div>
     <div class="eb">SPORTS SCIENCE</div>
-    <h2>측정 · 훈련 · 관리,<br>장비 6종으로 확인합니다</h2>
+    <h2><span class="ln">측정 · 훈련 · 관리,</span><br><span class="ln">장비 6종으로 확인합니다</span></h2>
     <p class="lead">힘 측정판(ForceDecks) · 근력 측정기(DynaMo) · 스피드 게이트(SmartSpeed)로, 눈으로는 보이지 않는 힘의 크기와 좌우 차이, 반복할 때의 흔들림까지 숫자로 확인합니다.</p>
     <div class="eqlinks"><a href="science.html#dynamo"><b>DynaMo</b><span>부위별 근력 · 좌우 차이 · 관절 가동범위</span><em>→</em></a><a href="science.html#forcedecks"><b>ForceDecks</b><span>점프 · 착지 · 균형에서 힘을 쓰는 방식</span><em>→</em></a><a href="science.html#speedgate"><b>Speed Gate</b><span>스프린트 · 5-10-5 방향전환 기록</span><em>→</em></a><a href="science.html#ronfic"><b>RONFIC Mini Plus</b><span>로봇 기반 근기능 평가 · 트레이닝</span><em>→</em></a><a href="science.html#gymaware"><b>GymAware</b><span>바벨 속도 기반 근력 · 파워 훈련</span><em>→</em></a><a href="science.html#bridge"><b>BridgeAthletic</b><span>운동 프로그램 · 컨디션 · 훈련 이력 관리</span><em>→</em></a></div>
     <div class="flow"><span>측정</span>→<span>분석</span>→<span>훈련</span>→<span>재측정 리포트</span></div>
@@ -418,7 +493,7 @@ nav ul li a.on:after{content:"";position:absolute;left:0;right:0;bottom:12px;hei
 
 <section id="report" class="tint"><div class="wrap">
   <div class="eb">REAL REPORT</div>
-  <h2>실제 측정 리포트는<br>이렇게 나옵니다</h2>
+  <h2><span class="ln">실제 측정 리포트는</span><br><span class="ln">이렇게 나옵니다</span></h2>
   <p class="lead">본움에서 측정한 한 선수의 무릎 굽힘(햄스트링) 근력 재측정 결과입니다. 선수 이름은 비공개로 처리했습니다.</p>
   <div class="rpt">
     <div class="rpt-hd"><div><b>VALD DynaMo · Knee Flexion</b><span>선수 A · 1차 2026.08.04 → 2차 2026.08.14 (약 10일)</span></div><div class="lg"><i class="b0"></i>1차<i class="b1"></i>2차</div></div>
@@ -439,7 +514,7 @@ nav ul li a.on:after{content:"";position:absolute;left:0;right:0;bottom:12px;hei
 
 <section id="analysis"><div class="wrap">
   <div class="eb">TEAM ANALYSIS</div>
-  <h2>측정에서 끝나지 않습니다.<br>팀 총평과 단계별 처방까지</h2>
+  <h2><span class="ln">측정에서 끝나지 않습니다.</span><br><span class="ln">팀 총평과 단계별 처방까지</span></h2>
   <p class="lead">선수별 분석 리포트(감독·학부모용)와 감독님용 팀 총평을 함께 드립니다. 아래는 2026년 8월 한 중학교 테니스부 9명을 측정한 실제 팀 총평 요약입니다.</p>
   <div class="snap">
     <div><small>5-10-5 방향전환</small><b>5.956 s</b><span>팀 평균 최고 기록 · 범위 5.689–6.256 s</span></div>
@@ -494,7 +569,7 @@ nav ul li a.on:after{content:"";position:absolute;left:0;right:0;bottom:12px;hei
   <div class="offer">
     <div>
       <div class="eb">TEAM PARTNERSHIP</div>
-      <h2>먼저, 무료로<br>경험해 보세요</h2>
+      <h2><span class="ln">먼저, 무료로</span><br><span class="ln">경험해 보세요</span></h2>
       <p class="lead">초 · 중 · 고 학교 운동부를 비롯해 유소년 클럽 · 실업 · 생활체육 팀이 협약하시면 첫 1회를 무료로 진행합니다.</p>
       <div style="margin-top:30px"><a class="btn w" href="bonum_team_proposal.pdf" download="본움_팀협약_제안서.pdf">팀 협약 제안서 다운로드 (PDF) ↓</a></div>
     </div>
