@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스포츠과학 시스템 — 본움 선수트레이닝센터</title>
+<meta name="description" content="본움의 스포츠과학 장비와 관리 시스템. VALD DynaMo · ForceDecks · Speed Gate 정밀 평가, RONFIC · GymAware 맞춤형 트레이닝, BridgeAthletic 디지털 관리.">
+<link rel="canonical" href="https://ssb15491-lgtm.github.io/bonum/science.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="본움 선수트레이닝센터">
+<meta property="og:title" content="스포츠과학 시스템 — 본움 선수트레이닝센터">
+<meta property="og:description" content="감각을 넘어 데이터로, 운동의 기준을 바꿉니다.">
+<meta property="og:url" content="https://ssb15491-lgtm.github.io/bonum/science.html">
+<meta property="og:image" content="https://ssb15491-lgtm.github.io/bonum/img/og.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+:root{--brand:#23458f;--brand-d:#1a3470;--accent:#2f6bdb;--accent-d:#2459bd;--brand-l:#7aa6ff;--tint:#f5f8fe;--line:#e3e8f1;--ink:#111827;--sub:#5b6474;--mute:#8a93a3;--gray:#f4f5f7}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:104px 0}
+.eb{font-size:13px;font-weight:800;letter-spacing:3px;color:var(--accent);text-transform:uppercase}
+h2{font-size:clamp(28px,4vw,42px);font-weight:850;letter-spacing:-1.4px;line-height:1.28;margin:14px 0}
+h2,h3,.tagline{text-wrap:balance}
+p,li,.lead{text-wrap:pretty}
+.lead{font-size:17px;color:var(--sub);max-width:660px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 24px;border-radius:10px;font-weight:700;font-size:15px;transition:.2s}
+.btn.p{background:var(--accent);color:#fff}
+.btn.p:hover{background:var(--accent-d)}
+.btn.l{border:1.5px solid var(--line);color:var(--ink);background:#fff}
+.btn.l:hover{border-color:var(--accent);color:var(--accent)}
+.btn.o{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:baseline;gap:8px;font-weight:850;font-size:20px;letter-spacing:-.3px;white-space:nowrap}
+.logo span{font-weight:500;color:var(--mute)}
+nav ul{display:flex;gap:4px;list-style:none;font-size:15px;color:#374151}
+nav li a{padding:8px 12px;border-radius:8px}
+nav li a:hover,nav li a.on{background:var(--tint);color:var(--accent)}
+nav li a.on{font-weight:700}
+nav .cta{padding:11px 18px;border-radius:9px;background:var(--accent);color:#fff;font-weight:700;font-size:14px}
+
+/* hero */
+.hero{position:relative;padding:170px 0 96px;background:#0d1320;color:#fff;overflow:hidden}
+.hero .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (prefers-reduced-motion:reduce){.hero .bgv{display:none}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,14,22,.93) 0%,rgba(10,14,22,.82) 55%,rgba(10,14,22,.55) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.hero .eb{color:var(--brand-l)}
+.hero .bar{width:44px;height:2px;background:var(--brand-l);margin:20px 0 24px}
+.hero h1{font-size:clamp(34px,5.4vw,60px);font-weight:880;letter-spacing:-2px;line-height:1.22;margin-bottom:24px}
+.hero h1 em{font-style:normal;color:var(--brand-l)}
+.hero p{font-size:17px;color:#d3d8e0;max-width:620px}
+.triad{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;max-width:720px;border-top:1px solid rgba(255,255,255,.22)}
+.triad div{padding:18px 18px 0 0}
+.triad b{display:block;font-size:13px;letter-spacing:2.5px;color:var(--brand-l);font-weight:800}
+.triad span{font-size:16px;font-weight:700}
+
+
+/* index */
+.idx{background:var(--gray);border-bottom:1px solid var(--line)}
+.idx .wrap{display:flex;gap:8px;flex-wrap:wrap;padding-top:20px;padding-bottom:20px}
+.idx a{padding:9px 16px;border-radius:30px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:700;color:#374151}
+.idx a:hover{border-color:var(--accent);color:var(--accent)}
+.idx a i{font-style:normal;color:var(--mute);font-weight:800;margin-right:6px}
+
+.hero.sci{padding:140px 0 84px}
+.hero.sci:before{display:none}
+.hero.sci .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero.sci .hpic{margin:0;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.08)}
+.hero.sci .hpic img{width:100%;aspect-ratio:3/2;object-fit:cover}
+@media (max-width:960px){.hero.sci .wrap{grid-template-columns:1fr;gap:36px}.hero.sci{padding:120px 0 64px}}
+/* shared blocks */
+.pno{display:flex;align-items:baseline;gap:12px}
+.pno b{font-size:40px;font-weight:880;color:#c9d1de;letter-spacing:-1px;line-height:1}
+.pno span{font-size:12.5px;font-weight:800;letter-spacing:2.5px;color:var(--accent)}
+.tagline{font-size:19px;font-weight:700;color:var(--brand);letter-spacing:-.4px;margin-bottom:14px}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 22px}
+.box h4{font-size:13px;letter-spacing:1.5px;color:var(--ink);font-weight:800;margin-bottom:12px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.box ul{list-style:none}
+.box li{position:relative;padding:6px 0 6px 18px;font-size:14.5px;color:#374151;border-bottom:1px dashed var(--line)}
+.box li:before{content:"";position:absolute;left:2px;top:15px;width:6px;height:6px;border-radius:2px;background:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:7px 14px;border-radius:30px;background:var(--tint);color:var(--brand);font-size:14px;font-weight:700}
+.pnote{margin-top:14px;font-size:13.5px;color:var(--mute)}
+
+/* proof */
+.proof{padding:64px 0;border-bottom:1px solid var(--line)}
+.proof .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.proof .grid div{padding:28px 26px;border-left:1px solid var(--line)}
+.proof .grid div:first-child{border-left:none}
+.proof b{display:block;font-size:clamp(28px,3.2vw,38px);font-weight:880;letter-spacing:-1px;color:var(--brand);line-height:1.15}
+.proof span{display:block;font-size:15px;font-weight:700;margin-top:6px}
+.proof small{display:block;font-size:12.5px;color:var(--mute);margin-top:4px}
+
+/* category */
+.cat{padding:100px 0 40px}
+.cat:nth-of-type(even){background:var(--gray)}
+.cathd{display:flex;gap:22px;align-items:center;padding-bottom:26px;border-bottom:2px solid var(--ink);margin-bottom:8px}
+.cno{font-size:64px;font-weight:880;color:var(--brand);letter-spacing:-2px;line-height:1}
+.cathd h2{margin:6px 0 0}
+
+/* equipment */
+.eq{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;padding:64px 0;border-bottom:1px solid var(--line)}
+.cat .eq:last-child{border-bottom:none}
+.eq.rev .eqm{order:2}
+.eqm{position:sticky;top:96px}
+.eqm figure.main{border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:#dfe3ea;box-shadow:0 20px 44px rgba(17,24,39,.12)}
+.eqm figure.main img,.eqm figure.main video{width:100%;height:100%;object-fit:cover;display:block}
+.eqm figure.ph{display:flex;align-items:center;justify-content:center;text-align:center;background:repeating-linear-gradient(135deg,#eef1f6 0 14px,#e6eaf1 14px 28px);box-shadow:none;border:1.5px dashed #c3cbd8}
+.eqm figure.ph b{display:block;font-size:24px;font-weight:850;color:#9aa4b5;letter-spacing:-.5px}
+.eqm figure.ph span{font-size:14px;color:var(--mute)}
+.subs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.subs figure{margin:0}
+.subs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#dfe3ea}
+.subs figcaption{font-size:12.5px;color:var(--mute);margin-top:6px}
+.eq h3{font-size:clamp(26px,3.2vw,34px);font-weight:850;letter-spacing:-1px;margin:12px 0 2px}
+.eq .ko{font-size:16px;font-weight:700;color:var(--sub);margin-bottom:14px}
+.eq .desc p{font-size:16px;color:var(--sub);margin-bottom:10px}
+.eq .box{margin-top:22px}
+.box ul.two{columns:2;column-gap:22px}
+.box ul.two li{break-inside:avoid}
+.use{margin-top:18px}
+.use>b{display:block;font-size:13px;letter-spacing:1.5px;font-weight:800;margin-bottom:10px}
+.vald{margin-top:20px;padding:18px 20px;border-left:3px solid var(--accent);background:var(--tint);border-radius:0 12px 12px 0}
+.vald b{display:block;font-size:13px;font-weight:800;color:var(--accent);margin-bottom:4px}
+.vald p{font-size:14.5px;color:#374151}
+
+/* cycle */
+.process{background:#fff}
+.cycwrap{display:grid;grid-template-columns:1fr;justify-items:center;margin-top:30px}
+.cyc{position:relative;width:min(760px,100%);aspect-ratio:1/1}
+.cyc svg{position:absolute;inset:0;width:100%;height:100%}
+.cyc .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:34%}
+.cyc .core small{display:block;font-size:12px;letter-spacing:3px;color:var(--accent);font-weight:800}
+.cyc .core b{display:block;font-size:clamp(20px,2.6vw,28px);font-weight:880;letter-spacing:-.8px;line-height:1.25;margin-top:6px}
+.cyc .core p{font-size:13.5px;color:var(--sub);margin-top:8px}
+.node{position:absolute;transform:translate(-50%,-50%);width:200px;text-align:center;background:#fff;padding:0 6px}
+.node i{font-style:normal;display:flex;align-items:center;justify-content:center;width:56px;height:56px;margin:0 auto 8px;border-radius:50%;background:var(--brand);color:#fff;font-weight:850;font-size:17px;box-shadow:0 0 0 8px #fff}
+.node:nth-child(n+5) i{background:var(--accent)}
+.node small{display:block;font-size:11px;letter-spacing:2px;color:var(--accent);font-weight:800}
+.node b{display:block;font-size:16.5px;margin-top:2px}
+.node p{font-size:13px;color:var(--sub);line-height:1.5;margin-top:4px}
+
+/* report */
+.report .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center;margin-top:10px}
+.report figure img{border-radius:14px;box-shadow:0 20px 44px rgba(17,24,39,.14);border:1px solid var(--line)}
+.report figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+.rlist{list-style:none;margin-top:22px}
+.rlist li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.rlist li i{font-style:normal;font-weight:850;color:var(--accent)}
+.rlist li b{display:block;font-size:16px}
+.rlist li span{font-size:14.5px;color:var(--sub)}
+.cases{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cases div{border:1.5px dashed #c9d1de;border-radius:14px;padding:20px;background:#fff}
+.cases b{display:block;font-size:14px;font-weight:800}
+.cases span{font-size:13.5px;color:var(--mute)}
+
+/* values */
+.values .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
+.val{border-radius:20px;padding:38px 36px;border:1px solid var(--line);background:#fff}
+.val.dark{background:var(--brand);color:#fff;border-color:var(--brand)}
+.val small{font-size:12.5px;letter-spacing:3px;font-weight:800;color:var(--accent)}
+.val.dark small{color:var(--brand-l)}
+.val h3{font-size:24px;font-weight:850;letter-spacing:-.6px;margin:8px 0 18px}
+.val ul{list-style:none}
+.val li{padding:11px 0 11px 30px;position:relative;font-size:15.5px;border-top:1px solid var(--line)}
+.val.dark li{border-color:rgba(255,255,255,.18);color:#e6ecf8}
+.val li:before{content:"✓";position:absolute;left:4px;top:10px;font-weight:900;color:var(--accent)}
+.val.dark li:before{color:var(--brand-l)}
+.val .lk{display:inline-block;margin-top:18px;font-size:14px;font-weight:700;border-bottom:1px solid currentColor}
+.src{margin-top:12px;font-size:12px;color:var(--mute)}
+
+/* brand msg */
+.msg{background:#0d1320;color:#fff;text-align:center;padding:120px 0}
+.msg .eb{color:var(--brand-l)}
+.msg h2{color:#fff;font-size:clamp(28px,4.2vw,44px);margin:20px 0 26px}
+.msg p{color:#aeb6c4;font-size:17px;max-width:640px;margin:0 auto 8px}
+.msg .sig{margin-top:34px;font-size:13px;letter-spacing:4px;color:#7d8798;font-weight:800}
+
+/* contact */
+.cta-grid{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cta-grid a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;font-weight:700;font-size:16px;background:#fff;transition:.15s}
+.cta-grid a:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 12px 28px rgba(47,107,219,.12)}
+.cta-grid a:after{content:"→";color:var(--accent);font-weight:900}
+.cinfo{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px 28px;font-size:15px;color:var(--sub)}
+.cinfo b{color:var(--ink)}
+.todo{background:#fff3b0;color:#5c4700;padding:1px 6px;border-radius:4px;font-size:12.5px;font-weight:700}
+footer{background:#0f1a33;color:#9aa6bd;padding:40px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:#fff}
+
+
+@media (max-width:960px){
+  nav ul{display:none}
+  section,.cat{padding:76px 0 30px}
+  .eq,.eq.rev{grid-template-columns:1fr;gap:26px;padding:48px 0}
+  .eq.rev .eqm{order:0}
+  .eqm{position:static}
+  .proof .grid{grid-template-columns:1fr 1fr}
+  .proof .grid div:nth-child(3){border-left:none}
+  .proof .grid div:nth-child(n+3){border-top:1px solid var(--line)}
+  .report .grid,.values .grid{grid-template-columns:1fr}
+  .report figure{max-width:420px}
+  .cta-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .cyc{aspect-ratio:auto}
+  .cyc svg{display:none}
+  .cyc .core{position:static;transform:none;width:auto;margin-bottom:18px;text-align:left}
+  .node{position:relative;left:auto!important;top:auto!important;transform:none;width:auto;display:grid;grid-template-columns:56px 1fr;gap:0 16px;text-align:left;padding:14px 0;border-top:1px solid var(--line)}
+  .node i{grid-row:1/4;margin:0;box-shadow:none}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  .hero{padding:130px 0 70px}
+  .triad{grid-template-columns:1fr;max-width:none}
+  .triad div{padding:14px 0 0}
+  .cno{font-size:46px}
+  .cathd{gap:14px}
+  .box ul.two{columns:1}
+  .proof .grid div{padding:20px 18px}
+  .cases{grid-template-columns:1fr}
+  .val{padding:28px 22px}
+  .cta-grid{grid-template-columns:1fr}
+  .msg{padding:84px 0}
+  .tagline{font-size:17px}
+  nav .cta{padding:9px 14px;font-size:13px}
+  .logo{font-size:18px}
+  .logo span{display:none}
+}
+
+/* nav v2 */
+nav ul{gap:28px!important}
+nav ul li a{padding:22px 2px!important;border-radius:0!important;background:none!important;font-size:15.5px;font-weight:600;color:#4b5563;position:relative}
+nav ul li a:hover{color:var(--ink)!important}
+nav ul li a.on{color:var(--brand)!important;font-weight:800}
+nav ul li a.on:after{content:"";position:absolute;left:0;right:0;bottom:12px;height:2px;border-radius:2px;background:var(--brand)}
+
+@media (max-width:960px){
+  nav ul{display:flex!important;gap:16px!important}
+  nav ul li a{font-size:14.5px;padding:22px 0!important}
+  nav ul .l{display:none}
+}
+@media (max-width:600px){
+  nav .wrap{gap:10px}
+  nav ul{gap:12px!important}
+  nav ul li a{font-size:13.5px}
+  nav .cta .l{display:none}
+  .logo span{display:none!important}
+}
+
+/* mobile polish */
+@media (max-width:760px){
+  .idx{position:sticky;top:66px;z-index:40;background:rgba(244,245,247,.96);backdrop-filter:blur(8px)}
+  .idx .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-top:12px;padding-bottom:12px;-webkit-overflow-scrolling:touch}
+  .idx .wrap::-webkit-scrollbar{display:none}
+  .idx a{flex:0 0 auto;padding:8px 14px;font-size:13.5px}
+  html{scroll-padding-top:128px}
+  .hero{padding:118px 0 56px}
+  .hero h1{font-size:31px;letter-spacing:-1.2px}
+  .hero p{font-size:15px}
+  .triad{grid-template-columns:repeat(3,1fr)!important;margin-top:30px}
+  .triad div{padding:14px 8px 0 0!important}
+  .triad b{font-size:10.5px;letter-spacing:1.2px}
+  .triad span{font-size:14px}
+  .acts{gap:10px}
+  .acts .btn{width:100%}
+  .box{padding:18px 16px}
+  .box li{font-size:14px}
+  .msg h2{font-size:25px}
+  .msg p{font-size:15px}
+  .msg p br{display:none}
+  .cinfo{flex-direction:column;gap:6px}
+}
+
+@media (max-width:760px){
+  .hero.sci{padding:110px 0 48px}
+  .hero.sci .hpic{border-radius:14px}
+  .proof{padding:40px 0}
+  .proof b{font-size:26px}
+  .proof span{font-size:14px}
+  .cat{padding:56px 0 16px}
+  .cathd{padding-bottom:18px}
+  .cathd h2{font-size:23px}
+  .eq,.eq.rev{padding:38px 0;gap:20px}
+  .eqm figure.main{border-radius:14px}
+  .subs{gap:8px}
+  .subs figcaption{font-size:11.5px}
+  .eq h3{font-size:25px}
+  .eq .desc p{font-size:15px}
+  .vald p{font-size:14px}
+  .eqm figure.ph b{font-size:19px}
+  section.process,section.report,section.values,#contact{padding:60px 0}
+  .node b{font-size:15.5px}
+  .rlist li b{font-size:15px}
+}
+.idx a.cur{background:var(--brand);border-color:var(--brand);color:#fff}
+.idx a.cur i{color:#b9cdf5}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="index.html" class="logo">본움<span>선수트레이닝센터</span></a>
+  <ul><li><a href="index.html">홈</a></li><li><a href="programs.html"><span class="l">선수트레이닝 </span>프로그램</a></li><li><a href="science.html" class="on">스포츠과학<span class="l"> 시스템</span></a></li></ul>
+  <a href="https://map.naver.com/p/entry/place/2088505203?placePath=%2Fticket" class="cta" target="_blank" rel="noopener"><span class="l">네이버 </span>예약 · 상담</a>
+</div></nav>
+
+<header class="hero sci"><div class="wrap"><div class="htxt">
+  <div class="eb">SPORTS SCIENCE &amp; TECHNOLOGY</div>
+  <div class="bar"></div>
+  <h1>감각을 넘어 데이터로,<br><em>운동의 기준</em>을 바꿉니다.</h1>
+  <p>본움은 스포츠과학 기반의 정밀 측정 장비와 디지털 트레이닝 시스템으로 개인의 신체 기능과 움직임을 분석합니다. 근력, 균형, 움직임의 속도, 힘을 발휘하는 능력부터 운동 수행 과정까지 객관적인 데이터로 확인하고, 개인에게 필요한 운동을 설계합니다.</p>
+  <p style="margin-top:10px">일상 속 움직임의 개선부터 전문 운동선수의 경기력 향상까지, 측정과 분석을 기반으로 체계적인 운동 관리 시스템을 제공합니다.</p>
+  <div class="triad">
+    <div><b>ASSESSMENT</b><span>정밀 평가</span></div>
+    <div><b>TRAINING</b><span>맞춤형 트레이닝</span></div>
+    <div><b>MONITORING</b><span>지속적인 변화 관리</span></div>
+  </div>
+</div>
+  <figure class="hpic"><img src="img/science/hero_main.jpg" alt="본움 센터에서 트레이너가 DynaMo로 어깨 근력을 측정하는 장면"></figure>
+</div></header>
+
+<div class="idx"><div class="wrap">
+  <a href="#dynamo"><i>01</i>DynaMo</a><a href="#forcedecks"><i>02</i>ForceDecks</a><a href="#speedgate"><i>03</i>Speed Gate</a><a href="#ronfic"><i>04</i>RONFIC</a><a href="#gymaware"><i>05</i>GymAware</a><a href="#bridge"><i>06</i>BridgeAthletic</a><a href="#process"><i>↻</i>관리 프로세스</a>
+</div></div>
+
+<section class="proof"><div class="wrap">
+  <div class="grid">
+    <div><b>2,300건+</b><span>2026년 본움 측정 기록</span><small>VALD Hub 집계 · 측정 선수 430명 이상</small></div>
+    <div><b>6종</b><span>평가 · 트레이닝 · 관리 장비</span><small>평가부터 재평가까지 한 흐름으로 연결</small></div>
+    <div><b>130+</b><span>VALD 사용 국가</span><small>세계 8,000여 기관 사용 · VALD 공식 자료</small></div>
+    <div><b>&lt;1%</b><span>ForceDecks 측정 오차</span><small>실험실 장비 대비 · Collings 외(2024)</small></div>
+  </div>
+</div></section>
+
+<section class="cat" id="assessment"><div class="wrap"><div class="cathd"><span class="cno">01</span><div><div class="eb">ASSESSMENT</div><h2>스포츠과학 기반 정밀 평가</h2></div></div><article class="eq" id="dynamo"><div class="eqm"><figure class="main"><img src="img/science/dynamo.jpg" alt="트레이너가 DynaMo로 발목 근력을 측정하는 장면" loading="lazy"></figure><div class="subs"><figure><img src="img/science/dynamo_data.jpg" alt="측정값이 태블릿에 실시간으로 표시됩니다" loading="lazy"><figcaption>측정값이 태블릿에 실시간으로 표시됩니다</figcaption></figure><figure><img src="img/science/care.jpg" alt="누운 자세에서의 어깨 근력 측정" loading="lazy"><figcaption>누운 자세에서의 어깨 근력 측정</figcaption></figure></div></div><div class="eqt">
+  <div class="pno"><b>01</b><span>MUSCLE STRENGTH ASSESSMENT</span></div>
+  <h3>VALD DynaMo</h3><p class="ko">디지털 근력 및 관절 기능 측정 시스템</p>
+  <p class="tagline">눈으로 확인하기 어려운 근력의 차이를 수치로 확인합니다.</p>
+  <div class="desc"><p>신체 각 부위의 근력과 관절 가동범위를 정량적으로 측정하는 스포츠과학 장비입니다.</p><p>좌우 근력 차이와 신체 부위별 기능적 약점을 파악하여 개인에게 필요한 운동 방향을 설정하고, 운동 전후의 변화를 객관적으로 확인합니다.</p><p>예를 들어 무릎이나 어깨에 불편함이 있는 경우, 해당 부위의 근력과 좌우 차이를 측정하여 운동 프로그램을 설계하는 데 활용합니다.</p></div>
+  <div class="box"><h4>주요 측정 지표</h4><ul class="two"><li>최대 근력 (Peak Force)</li><li>힘 발현율 (RFD)</li><li>좌우 근력 비대칭 (Asymmetry)</li><li>관절 가동범위 (ROM)</li><li>악력 (Grip Strength)</li></ul></div>
+  <div class="use"><b>활용 분야</b><div class="chips"><span>체형교정</span><span>근기능 회복</span><span>부상 후 근력 평가</span><span>선수 피지컬 평가</span></div></div><div class="vald"><b>공식 자료로 보는 DynaMo</b><p>밀기 · 당기기 · 악력 · 관절 각도를 한 장비로 측정하며, 신체 주요 관절에서 수백 가지 테스트가 가능합니다. 결과는 측정과 동시에 화면에 나타나고 선수 기록에 자동 저장되어, 이전 측정값과 바로 비교할 수 있습니다.</p></div>
+</div></article><article class="eq rev" id="forcedecks"><div class="eqm"><figure class="main"><img src="img/science/forcedecks.jpg" alt="트레이너가 ForceDecks 측정을 진행하는 장면" loading="lazy"></figure><div class="subs"><figure><img src="img/science/fd_graph.jpg" alt="점프 시 힘 그래프 화면" loading="lazy"><figcaption>점프 시 힘 그래프 화면</figcaption></figure><figure><img src="img/science/forcedecks_data.jpg" alt="한 발 균형 테스트 화면" loading="lazy"><figcaption>한 발 균형 테스트 화면</figcaption></figure></div></div><div class="eqt">
+  <div class="pno"><b>02</b><span>HUMAN MOVEMENT ANALYSIS</span></div>
+  <h3>VALD ForceDecks</h3><p class="ko">이중 지면반력 기반 움직임 분석 시스템</p>
+  <p class="tagline">같은 움직임이라도 힘을 사용하는 방식은 다릅니다.</p>
+  <div class="desc"><p>두 개의 정밀 지면반력판을 통해 신체가 지면에 가하는 힘을 측정하고 분석하는 스포츠과학 장비입니다.</p><p>서기, 앉았다 일어나기, 점프, 착지 등의 움직임에서 힘을 만들어내고 흡수하는 과정을 분석합니다.</p><p>단순히 움직임의 결과만 확인하는 것이 아니라 신체가 어떤 방식으로 힘을 사용하고 있는지 파악하여 개인별 운동 방향을 설정합니다.</p></div>
+  <div class="box"><h4>주요 측정 지표</h4><ul class="two"><li>지면반력 (Ground Reaction Force)</li><li>힘 발현율 (RFD)</li><li>반응성 근력 지수 (RSI)</li><li>감속 및 추진 능력 (Braking & Propulsion)</li><li>신장성 근기능 (Eccentric Function)</li><li>좌우 비대칭 (Asymmetry)</li><li>신체 균형 및 자세 안정성</li></ul></div>
+  <div class="use"><b>활용 분야</b><div class="chips"><span>신체 균형 평가</span><span>움직임 분석</span><span>부상 후 기능 평가</span><span>점프 및 착지 능력</span><span>선수 퍼포먼스 평가</span></div></div><div class="vald"><b>공식 자료로 보는 ForceDecks</b><p>점프 · 스쿼트 · 등척성 근력 · 균형 등 20가지 이상의 동작을 자동으로 인식해 분석하고, 발판 한 개당 초당 1,000회 힘을 기록합니다. 연구용 실험실 장비와 비교한 검증 연구에서 200여 개 지표의 차이가 1% 미만으로 보고되었습니다(Collings 외, 2024).</p></div>
+</div></article><article class="eq" id="speedgate"><div class="eqm"><figure class="main"><video src="video/science/speedgate.mp4" poster="img/science/speedgate.jpg" autoplay muted loop playsinline preload="metadata" aria-label="선수가 스피드 게이트 사이를 달리는 측정 장면"></video></figure></div><div class="eqt">
+  <div class="pno"><b>03</b><span>SPEED &amp; AGILITY ASSESSMENT</span></div>
+  <h3>Speed Gate</h3><p class="ko">스피드 및 방향전환 능력 측정 시스템</p>
+  <p class="tagline">빠르게 움직이는 능력에도 객관적인 기준이 필요합니다.</p>
+  <div class="desc"><p>구간별 이동 시간을 정밀하게 측정하여 가속 능력, 이동 속도 및 방향전환 수행 능력을 평가하는 시스템입니다.</p><p>개인의 운동 수행 능력을 객관적으로 확인하고, 종목별 특성과 운동 목적에 적합한 트레이닝 프로그램을 설계하는 데 활용합니다.</p><p>반복적인 측정을 통해 실제 훈련이 수행 능력의 변화로 이어지고 있는지 확인합니다.</p></div>
+  <div class="box"><h4>주요 측정 항목</h4><ul class="two"><li>구간별 스프린트 기록 (Sprint)</li><li>가속 능력 (Acceleration)</li><li>구간별 평균 이동 속도 (Speed)</li><li>방향전환 능력 (Change of Direction)</li><li>5-10-5 방향전환 테스트</li></ul></div>
+  <div class="use"><b>활용 분야</b><div class="chips"><span>유소년 운동능력 평가</span><span>선수 피지컬 평가</span><span>종목별 스피드 훈련</span><span>스포츠 복귀 평가</span></div></div><div class="vald"><b>공식 자료로 보는 SmartSpeed</b><p>본움은 VALD SmartSpeed 타이밍 게이트를 사용합니다. 설치와 연결이 빨라 현장에서 바로 측정할 수 있고, 스프린트 · 방향전환 · 반응 속도 등 다양한 드릴을 같은 기준으로 기록합니다.</p></div>
+</div></article></div></section>
+<section class="cat" id="training"><div class="wrap"><div class="cathd"><span class="cno">02</span><div><div class="eb">TRAINING</div><h2>데이터 기반 맞춤형 트레이닝</h2></div></div><article class="eq" id="ronfic"><div class="eqm"><figure class="main"><img src="img/science/ronfic.jpg" alt="RONFIC Mini Plus로 어깨 근기능 트레이닝을 진행하는 장면" loading="lazy"></figure><div class="subs"><figure><img src="img/science/ronfic_data.jpg" alt="운동 수행 데이터 화면" loading="lazy"><figcaption>운동 수행 데이터 화면</figcaption></figure><figure><img src="img/science/ronfic_screen.jpg" alt="균형 · 관절 평가 프로그램" loading="lazy"><figcaption>균형 · 관절 평가 프로그램</figcaption></figure></div></div><div class="eqt">
+  <div class="pno"><b>04</b><span>SMART REHABILITATION &amp; TRAINING</span></div>
+  <h3>RONFIC Mini Plus</h3><p class="ko">로봇 기반 정밀 근기능 평가 및 트레이닝 시스템</p>
+  <p class="tagline">모든 사람에게 같은 운동 강도가 적합한 것은 아닙니다.</p>
+  <div class="desc"><p>개인의 근기능과 운동 수행 수준에 따라 운동 저항과 움직임 속도를 세밀하게 설정할 수 있는 로봇 기반 스마트 트레이닝 장비입니다.</p><p>다양한 근수축 방식과 저항 조건을 적용하여 일반적인 웨이트 트레이닝에서 구현하기 어려운 정밀한 운동 환경을 제공합니다.</p><p>신체 기능 회복이 필요한 일반 회원부터 높은 수준의 근기능이 요구되는 전문 운동선수까지 개인의 상태와 목적에 맞는 트레이닝이 가능합니다.</p></div>
+  <div class="box"><h4>주요 기능</h4><ul class="two"><li>등속성 운동 (Isokinetic)</li><li>등장성 운동 (Isotonic)</li><li>신장성 운동 (Eccentric)</li><li>관절 위치 감각 평가 (JPS)</li><li>스프링 저항 트레이닝</li><li>진동 저항 트레이닝</li><li>개인별 운동 부하 설정</li></ul></div>
+  <div class="use"><b>활용 분야</b><div class="chips"><span>근기능 회복</span><span>체형교정 운동</span><span>관절 안정성 훈련</span><span>고유수용성 감각 훈련</span><span>스포츠 재활 및 퍼포먼스</span></div></div>
+</div></article><article class="eq rev" id="gymaware"><div class="eqm"><figure class="main ph"><div><b>GymAware</b><span>실제 장비 · 측정 화면 사진 준비 중</span></div></figure><p class="pnote"><span class="todo">초안: GymAware 장비 · 측정 화면 사진 받으면 교체</span></p></div><div class="eqt">
+  <div class="pno"><b>05</b><span>VELOCITY-BASED TRAINING</span></div>
+  <h3>GymAware</h3><p class="ko">속도 기반 정밀 웨이트 트레이닝 시스템</p>
+  <p class="tagline">무게뿐만 아니라, 힘을 얼마나 빠르고 효율적으로 발휘하는지 분석합니다.</p>
+  <div class="desc"><p>바벨의 이동 속도와 움직임을 측정하여 근력, 파워 및 반복 운동에 따른 수행 능력의 변화를 분석하는 스포츠과학 장비입니다.</p><p>VBT(Velocity-Based Training)는 운동 중량과 반복 횟수만을 기준으로 훈련하는 것이 아니라, 실제 움직임의 속도를 기반으로 운동 강도를 설정하는 방식입니다.</p><p>개인의 당일 수행 능력과 반복에 따른 속도 감소를 고려하여 적절한 운동 강도와 훈련량을 설정하는 데 활용합니다.</p></div>
+  <div class="box"><h4>주요 측정 지표</h4><ul class="two"><li>평균 및 최대 운동 속도 (Velocity)</li><li>파워 (Power)</li><li>바벨 이동 궤적 (Bar Trajectory)</li><li>반복 수행에 따른 속도 손실 (Velocity Loss)</li><li>부하-속도 프로파일 (Load-Velocity Profile)</li></ul></div>
+  <div class="use"><b>활용 분야</b><div class="chips"><span>근력 및 파워 향상</span><span>개인별 운동 강도 설정</span><span>훈련 피로도 모니터링</span><span>선수 퍼포먼스 향상</span></div></div>
+</div></article></div></section>
+<section class="cat" id="monitoring"><div class="wrap"><div class="cathd"><span class="cno">03</span><div><div class="eb">MONITORING</div><h2>디지털 통합 관리</h2></div></div><article class="eq" id="bridge"><div class="eqm"><figure class="main ph"><div><b>BridgeAthletic</b><span>실제 장비 · 측정 화면 사진 준비 중</span></div></figure><p class="pnote"><span class="todo">초안: 앱 화면 캡처(개인정보 가린 것) 받으면 교체</span></p></div><div class="eqt">
+  <div class="pno"><b>06</b><span>DIGITAL TRAINING &amp; ATHLETE MANAGEMENT</span></div>
+  <h3>BridgeAthletic</h3><p class="ko">디지털 트레이닝 및 통합 선수 관리 플랫폼</p>
+  <p class="tagline">센터에서의 운동이 끝나도 관리는 계속됩니다.</p>
+  <div class="desc"><p>개인별 운동 프로그램 설계부터 운동 수행 기록, 컨디션 모니터링, 장기적인 훈련 이력까지 관리하는 디지털 트레이닝 플랫폼입니다.</p><p>전용 애플리케이션을 통해 개인별 운동 프로그램과 운동 영상을 확인할 수 있으며, 수행 기록을 기반으로 코치가 운동 진행 상황을 파악하고 프로그램을 조정할 수 있습니다.</p><p>AI 지원 프로그래밍 기능과 체계적인 데이터 관리를 활용하여 운동 관리의 전문성과 연속성을 높입니다.</p></div>
+  <div class="box"><h4>주요 기능</h4><ul class="two"><li>개인별 운동 프로그램 설계</li><li>AI 지원 트레이닝 프로그래밍</li><li>운동 영상 및 가이드 제공</li><li>운동 수행 기록 관리</li><li>컨디션 및 주관적 운동 강도 모니터링</li><li>훈련량 및 장기 훈련 이력 관리</li><li>개인 및 팀 단위 트레이닝 관리</li></ul></div>
+  <div class="use"><b>활용 분야</b><div class="chips"><span>개인 맞춤형 운동</span><span>원격 트레이닝</span><span>전문 운동선수 관리</span><span>팀트레이닝</span><span>장기 훈련 계획</span></div></div>
+</div></article></div></section>
+
+<section class="process" id="process"><div class="wrap">
+  <div class="eb">BONUM SPORTS SCIENCE PROCESS</div>
+  <h2>측정에서 끝나지 않고, 다시 측정으로 이어집니다.</h2>
+  <p class="lead">본움의 장비와 플랫폼은 하나의 순환 과정 안에서 쓰입니다. 재평가 결과가 다음 단계의 출발점이 됩니다.</p>
+  <div class="cycwrap"><div class="cyc">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23458f"/><stop offset="1" stop-color="#7aa6ff"/></linearGradient></defs><circle cx="50" cy="50" r="38" fill="none" stroke="url(#rg)" stroke-width=".6" stroke-dasharray="1.4 1.2"/><polygon points="-1.8,-1.8 1.8,0 -1.8,1.8" fill="#2f6bdb" transform="translate(72.34 19.26) rotate(36)"/><polygon points="-1.8,-1.8 1.8,0 -1.8,1.8" fill="#2f6bdb" transform="translate(86.14 61.74) rotate(108)"/><polygon points="-1.8,-1.8 1.8,0 -1.8,1.8" fill="#2f6bdb" transform="translate(50.00 88.00) rotate(180)"/><polygon points="-1.8,-1.8 1.8,0 -1.8,1.8" fill="#2f6bdb" transform="translate(13.86 61.74) rotate(252)"/><polygon points="-1.8,-1.8 1.8,0 -1.8,1.8" fill="#2f6bdb" transform="translate(27.66 19.26) rotate(324)"/></svg>
+    <div class="core"><small>BONUM CYCLE</small><b>평가 → 분석 → 설계<br>→ 관리 → 재평가</b><p>변화를 확인할 때마다<br>다음 목표를 다시 세웁니다.</p></div>
+    <div class="node" style="left:50%;top:9%"><i>01</i><small>ASSESSMENT</small><b>초기 정밀 평가</b><p>스포츠과학 장비로 현재의 신체 기능과 운동 수행 능력을 측정합니다.</p></div><div class="node" style="left:89%;top:37%"><i>02</i><small>ANALYSIS</small><b>데이터 분석</b><p>측정 결과를 해석하여 강점과 보완이 필요한 기능을 파악합니다.</p></div><div class="node" style="left:74%;top:85%"><i>03</i><small>PROGRAMMING</small><b>개인별 운동 설계</b><p>평가 결과와 운동 목적을 기반으로 맞춤형 프로그램을 설계합니다.</p></div><div class="node" style="left:26%;top:85%"><i>04</i><small>MONITORING</small><b>트레이닝 및 지속 관리</b><p>수행 능력과 컨디션을 확인하며 강도와 프로그램을 조정합니다.</p></div><div class="node" style="left:11%;top:37%"><i>05</i><small>REASSESSMENT</small><b>재평가 및 변화 확인</b><p>초기 결과와 비교해 변화를 확인하고 다음 목표를 설정합니다.</p></div>
+  </div></div>
+</div></section>
+
+<section class="report" style="background:var(--gray)"><div class="wrap">
+  <div class="grid">
+    <figure><img src="img/science/report.jpg" alt="개인정보를 가린 유소년 선수 피지컬 분석 리포트 예시" loading="lazy"><figcaption>평가 리포트 예시 · 선수 이름과 개인정보는 가렸습니다</figcaption></figure>
+    <div>
+      <div class="eb">DATA REPORT</div>
+      <h2>측정 결과는 리포트로 돌려드립니다.</h2>
+      <p class="lead">숫자만 나열하지 않습니다. 결과가 무엇을 뜻하는지, 그래서 어떤 운동을 하는지까지 한 장에 정리합니다.</p>
+      <ul class="rlist">
+        <li><i>01</i><div><b>한눈에 보는 핵심 결과</b><span>근력 · 점프 · 균형 · 스피드의 주요 수치</span></div></li>
+        <li><i>02</i><div><b>종목과의 연결</b><span>측정값이 경기 움직임에 어떤 의미인지 설명</span></div></li>
+        <li><i>03</i><div><b>좌우 균형 점검</b><span>양쪽 차이를 그래프로 비교</span></div></li>
+        <li><i>04</i><div><b>종합 의견과 다음 목표</b><span>보완할 기능과 다음 측정까지의 운동 방향</span></div></li>
+      </ul>
+      <div class="cases">
+        <div><b>운동 전후 비교 사례 · 일반 회원</b><span class="todo">동의 받은 사례가 생기면 추가</span></div>
+        <div><b>운동 전후 비교 사례 · 선수</b><span class="todo">동의 받은 사례가 생기면 추가</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="values"><div class="wrap">
+  <div class="eb">VALUE</div>
+  <h2>누구에게나, 각자에게 맞는 스포츠과학</h2>
+  <div class="grid">
+    <div class="val"><small>FOR EVERYONE</small><h3>일반 회원을 위한 스포츠과학</h3><ul>
+      <li>현재 내 몸의 상태를 객관적으로 확인</li><li>좌우 근력 차이 및 신체 기능 평가</li><li>개인에게 적합한 운동 방향 설정</li><li>운동 강도 및 수행 과정 관리</li><li>운동 전후의 신체 기능 변화 확인</li></ul>
+      <a class="lk" href="https://map.naver.com/p/entry/place/2088505203?placePath=%2Fticket" target="_blank" rel="noopener" style="color:var(--accent)">평가 예약하기 →</a></div>
+    <div class="val dark"><small>FOR ATHLETES</small><h3>전문 운동선수를 위한 스포츠과학</h3><ul>
+      <li>종목별 피지컬 프로파일링</li><li>근력, 파워, 스피드 및 감속 능력 평가</li><li>개인별 훈련 강도 및 운동량 설정</li><li>부상 후 기능 회복 및 스포츠 복귀 평가</li><li>장기적인 선수 컨디션 및 경기력 관리</li></ul>
+      <a class="lk" href="programs.html">선수트레이닝 프로그램 보기 →</a></div>
+  </div>
+</div></section>
+
+<section class="msg"><div class="wrap">
+  <div class="eb">BONUM SPORTS SCIENCE</div>
+  <h2>장비를 보유하는 것과<br>데이터를 활용하는 것은 다릅니다.</h2>
+  <p>본움은 측정 자체를 목적으로 하지 않습니다.</p>
+  <p>측정된 데이터를 해석하고, 해석된 데이터를 운동에 적용하며,<br>운동의 결과를 다시 데이터로 확인합니다.</p>
+  <p style="margin-top:22px">일상 속 움직임의 개선부터 전문 운동선수의 경기력 향상까지.</p>
+  <h2 style="font-size:clamp(24px,3.4vw,34px);margin-top:30px">데이터로 몸을 이해하고,<br>근거로 움직임을 바꿉니다.</h2>
+  <div class="sig">BONUM SPORTS SCIENCE CENTER</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="eb">CONTACT &amp; RESERVATION</div>
+  <h2>평가 예약 및 상담</h2>
+  <p class="lead">개인 평가는 네이버 예약으로, 팀 · 기관 측정 문의는 전화로 바로 연결됩니다.</p>
+  <div class="cta-grid">
+    <a href="https://map.naver.com/p/entry/place/2088505203?placePath=%2Fticket" target="_blank" rel="noopener">스포츠과학 정밀 평가 예약</a>
+    <a href="programs.html">선수트레이닝 프로그램 보기</a>
+    <a href="tel:010-3594-1455">팀 · 기관 단체 측정 문의</a>
+  </div>
+  <div class="cinfo">
+    <span>대표번호 <b><a href="tel:033-735-0302">033-735-0302</a></b></span>
+    <span>팀 · 협약 상담 <b><a href="tel:010-3594-1455">010-3594-1455</a></b> (김민석 대표)</span>
+    <span>원주시 미래로 1 강림빌딩 3층 303호</span>
+  </div>
+  <p class="src">장비 성능 관련 수치는 VALD Performance 공식 자료(valdperformance.com) 및 Collings 외(2024) 검증 연구 기준입니다.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <span><b>본움 선수트레이닝센터</b> · 선수 트레이닝 · 유소년 전문 · 원주</span>
+  <span>본움의 프로그램은 의학적 진단·치료가 아닌 운동 프로그램입니다. © 2026 BONUM</span>
+</div></footer>
+<script>
+(function(){var links=[].slice.call(document.querySelectorAll('.idx a[href^="#"]'));if(!links.length||!('IntersectionObserver' in window))return;
+var map={};links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t)map[t.id]=a});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var a=map[e.target.id];if(!a)return;links.forEach(function(l){l.classList.remove('cur')});a.classList.add('cur');var w=a.parentNode;if(w.scrollWidth>w.clientWidth)w.scrollTo({left:a.offsetLeft-18,behavior:'smooth'})}})},{rootMargin:'-45% 0px -50% 0px'});
+Object.keys(map).forEach(function(id){io.observe(document.getElementById(id))})})();
+</script>
+</body>
+</html>
