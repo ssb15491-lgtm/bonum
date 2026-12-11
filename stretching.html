@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>패시브 스트레칭 컨디셔닝 — 본움 선수트레이닝센터</title>
-<meta name="description" content="본움의 선수 패시브 스트레칭 컨디셔닝. VALD 측정 결과에 맞춰 트레이너가 직접 스트레칭하고, 피지컬 코치의 움직임 코칭으로 이어집니다.">
+<title>패시브 스트레칭 · 대회 현장 지원 — 본움 선수트레이닝센터</title>
+<meta name="description" content="본움과 에스핏스트레치의 선수 패시브 스트레칭과 대회 현장 지원. VALD 측정 결과에 맞춰 트레이너가 직접 스트레칭하고, 대회장에는 테이핑과 패시브 스트레칭으로 함께 나갑니다.">
 <link rel="canonical" href="https://ssb15491-lgtm.github.io/bonum/stretching.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="본움 선수트레이닝센터">
-<meta property="og:title" content="패시브 스트레칭 컨디셔닝 — 본움 선수트레이닝센터">
+<meta property="og:title" content="패시브 스트레칭 · 대회 현장 지원 — 본움 선수트레이닝센터">
 <meta property="og:description" content="벤치에서 기다리던 시간, 몸을 관리하는 시간으로.">
 <meta property="og:url" content="https://ssb15491-lgtm.github.io/bonum/stretching.html">
 <meta property="og:image" content="https://ssb15491-lgtm.github.io/bonum/img/og_v2.jpg">
@@ -397,26 +397,37 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
   .when a{padding:24px 22px 22px}
   .when b{font-size:19px}
 }
-/* on-site banner (2026-12-11) */
-.obsec{padding:72px 0}
-.obanner{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:36px 40px;border-radius:20px;background:radial-gradient(80% 120% at 100% 0%,rgba(64,110,214,.45) 0%,rgba(64,110,214,0) 60%),linear-gradient(135deg,#0f1a33 0%,#23458f 100%);color:#fff;text-decoration:none}
-.obanner .eb{color:#8fb0f0}
-.obanner b{display:block;font-family:Paperlogy,"Pretendard Variable",sans-serif;font-weight:700;font-size:26px;letter-spacing:-.5px;margin:8px 0}
-.obanner p{color:rgba(255,255,255,.8);font-size:15px;line-height:1.7}
-.obtn{flex-shrink:0;padding:14px 22px;border-radius:12px;background:#fff;color:var(--brand);font-weight:800;font-size:15px;white-space:nowrap;transition:transform .2s}
-.obanner:hover .obtn{transform:translateX(4px)}
-@media (max-width:760px){.obsec{padding:48px 0}.obanner{flex-direction:column;align-items:flex-start;padding:28px 24px;gap:20px}.obanner b{font-size:22px}}
-/* nav 5 items (2026-12-11) */
-nav .cta{white-space:nowrap;flex-shrink:0}
-@media (max-width:400px){nav .wrap{gap:8px}nav ul{gap:10px!important}nav ul li a{font-size:13px}nav .cta{padding:8px 11px;font-size:12.5px}}
-@media (max-width:359px){nav .wrap{padding-left:14px;padding-right:14px;gap:6px}nav ul{gap:7px!important}nav ul li a{font-size:12.5px}nav .cta{padding:7px 8px;font-size:12px}}
+/* on-site block (2026-12-11) */
+.onsite .jobs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.onsite .job{border:1px solid var(--line);border-radius:18px;background:#fff;padding:24px 24px 22px;display:flex;flex-direction:column}
+.onsite .job.s{background:var(--brand);border-color:var(--brand);color:#fff}
+.onsite .job em{font-style:normal;font-family:Paperlogy,"Pretendard Variable",sans-serif;font-weight:600;font-size:34px;color:#c9d1de;line-height:1}
+.onsite .job.s em{color:rgba(255,255,255,.35)}
+.onsite .job b{display:block;font-family:Paperlogy,"Pretendard Variable",sans-serif;font-weight:700;font-size:21px;letter-spacing:-.4px;margin:12px 0 8px}
+.onsite .job p{font-size:14.5px;color:var(--sub);flex:1}
+.onsite .job.s p{color:rgba(255,255,255,.82)}
+.onsite .job .who{align-self:flex-start;margin-top:18px;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:30px;background:var(--tint);color:var(--brand)}
+.onsite .job.s .who{background:rgba(255,255,255,.16);color:#fff}
+.rech{margin-top:72px}
+.rech b{display:block;font-family:Paperlogy,"Pretendard Variable",sans-serif;font-weight:700;font-size:26px;letter-spacing:-.5px;margin-top:10px}
+.recs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+.rec{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.rec video,.rec .ph{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.rec .ph{position:relative;background:radial-gradient(90% 80% at 86% 8%,rgba(64,110,214,.55) 0%,rgba(64,110,214,0) 60%),linear-gradient(155deg,#0f1a33 0%,#1b3373 100%)}
+.rec .ph svg{position:absolute;inset:14% 18%;width:64%;height:72%}
+.rec .in{padding:16px 18px 18px}
+.rec small{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--accent)}
+.rec b{display:block;font-size:16px;margin-top:4px;line-height:1.4}
+.rec span{display:block;font-size:13.5px;color:var(--sub);margin-top:4px}
+@media (max-width:960px){.recs{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.onsite .jobs{grid-template-columns:1fr;gap:12px}.onsite .job{padding:22px 20px 20px}.rech{margin-top:52px}.rech b{font-size:22px}.recs{gap:10px}.rec .in{padding:12px 12px 14px}.rec b{font-size:14.5px}.rec span{font-size:12.5px}}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
   <a href="index.html" class="logo">본움<span>선수트레이닝센터</span></a>
-  <ul><li><a href="index.html">홈</a></li><li><a href="programs.html"><span class="l">선수트레이닝 </span>프로그램</a></li><li><a href="science.html"><span class="l">스포츠과학 </span>장비</a></li><li><a href="stretching.html" class="on"><span class="l">패시브 </span>스트레칭</a></li><li><a href="onsite.html"><span class="l">대회 </span>현장<span class="l"> 지원</span></a></li></ul>
+  <ul><li><a href="index.html">홈</a></li><li><a href="programs.html"><span class="l">선수트레이닝 </span>프로그램</a></li><li><a href="science.html">스포츠과학 장비</a></li></ul>
   <a href="https://map.naver.com/p/entry/place/2088505203?placePath=%2Fticket" class="cta" target="_blank" rel="noopener"><span class="l">네이버 </span>예약 · 상담</a>
 </div></nav>
 
@@ -485,16 +496,35 @@ nav .cta{white-space:nowrap;flex-shrink:0}
     <a href="programs.html#p2"><small>REHABILITATION &amp; CARE</small><b>재활 · 케어 과정에서</b><p>부상 이후 기능 회복 과정에서 <span class="nw">관절 가동범위 회복 운동과</span> 함께 진행합니다.</p><span class="more">재활 및 케어 보기 →</span></a>
     <a href="programs.html#p2"><small>RECOVERY</small><b>경기 · 훈련 후 회복</b><p>반복되는 경기와 훈련 사이, <span class="nw">회복 시간에</span> 컨디션을 정돈합니다.</p><span class="more">프로그램 구성 보기 →</span></a>
     <a href="index.html#team"><small>TEAM MEASUREMENT</small><b>팀 측정 날, 부상 선수</b><p>팀 측정 때 부상으로 측정에 참여하기 어려운 선수는 <span class="nw">패시브 스트레칭으로</span> <span class="nw">컨디션을 관리합니다.</span></p><span class="more">팀 협약 보기 →</span></a>
-    <a href="onsite.html"><small>ON-SITE</small><b>대회 현장</b><p>대회장에 함께 나가 <span class="nw">테이핑과 패시브 스트레칭으로</span> <span class="nw">선수 컨디션을 관리합니다.</span></p><span class="more">대회 현장 지원 보기 →</span></a>
+    <a href="#onsite"><small>ON-SITE</small><b>대회 현장</b><p>대회장에 함께 나가 <span class="nw">테이핑과 패시브 스트레칭으로</span> <span class="nw">선수 컨디션을 관리합니다.</span></p><span class="more">대회 현장 지원 보기 →</span></a>
   </div>
   <p class="vnote">팀 협약 시 첫 1회 무료 구성에도 <span class="nw">패시브 스트레칭 컨디셔닝이</span> 포함됩니다. <a href="index.html#team" style="color:var(--accent);font-weight:700;white-space:nowrap">팀 협약 혜택 보기 →</a></p>
 </div></section>
 
-<section id="onsite" class="obsec"><div class="wrap">
-  <a class="obanner" href="onsite.html">
-    <div><div class="eb">ON-SITE SUPPORT</div><b>대회 현장에도 함께 나갑니다</b><p>본움과 에스핏스트레치가 함께 대회장에 나가, <span class="nw">테이핑과 패시브 스트레칭으로</span> <span class="nw">선수 컨디션을 관리합니다.</span></p></div>
-    <span class="obtn">대회 현장 지원 보기 →</span>
-  </a>
+<section id="onsite" class="onsite"><div class="wrap"><div class="tgrid">
+  <div class="tmed">
+    <figure class="tmain"><video src="video/programs/pg2.mp4" poster="img/programs/pg2.jpg" autoplay muted loop playsinline preload="metadata" aria-label="대회 현장에서 트레이너가 선수에게 테이핑을 하는 장면"></video></figure>
+    <figcaption>대회 현장 테이핑 지원</figcaption>
+  </div>
+  <div>
+    <div class="eb">ON-SITE SUPPORT</div>
+    <h2>대회장에도,<br>트레이너가 함께 갑니다</h2>
+    <p class="lead">본움과 에스핏스트레치가 한 팀으로 대회장에 나가, <span class="nw">테이핑과 패시브 스트레칭으로</span> <span class="nw">선수 컨디션을 관리합니다.</span> 감독님은 경기 운영에 집중하시고, <span class="nw">선수의 몸은</span> <span class="nw">현장에서 본움이 맡습니다.</span></p>
+    <div class="jobs">
+      <div class="job"><em>01</em><b>테이핑</b><p>경기에 나서는 선수의 테이핑을 <span class="nw">대회장에서 바로 지원합니다.</span></p><span class="who">본움</span></div>
+      <div class="job s"><em>02</em><b>패시브 스트레칭</b><p>경기 전후와 경기 사이, <span class="nw">패시브 스트레칭으로</span> <span class="nw">선수 컨디션을 관리합니다.</span></p><span class="who">에스핏스트레치</span></div>
+    </div>
+    <p class="pnote">부상이 의심되면 <span class="nw">대회 의료진이나 의료기관 진료를</span> 먼저 안내합니다.</p>
+  </div>
+</div>
+  <div class="rech"><div class="eb">2026 RECORDS</div><b>2026년, 농구대회 4곳에 나갔습니다</b></div>
+  <div class="recs">
+    <div class="rec"><video src="video/teams/t09.mp4" poster="img/teams/t09.jpg" autoplay muted loop playsinline preload="metadata" aria-label="치악배 전국 유소년 농구대회 현장"></video><div class="in"><small>2026 · 농구</small><b>치악배 전국 유소년 농구대회</b><span>대회 현장 컨디셔닝</span></div></div>
+    <div class="rec"><video src="video/teams/t17.mp4" poster="img/teams/t17.jpg" autoplay muted loop playsinline preload="metadata" aria-label="제천의림지배 농구대회 현장"></video><div class="in"><small>2026 · 농구</small><b>제천의림지배 농구대회</b><span>대회 현장 컨디셔닝</span></div></div>
+    <div class="rec"><div class="ph" aria-hidden="true"><svg viewBox="0 0 160 100" fill="none"><rect x="4" y="4" width="152" height="92" rx="4" stroke="#8fb0f0" stroke-width="2" opacity=".5"/><path d="M80 4V96" stroke="#8fb0f0" stroke-width="2" opacity=".5"/><circle cx="80" cy="50" r="16" stroke="#8fb0f0" stroke-width="2" opacity=".5"/><path d="M4 30H30V70H4M156 30H130V70H156" stroke="#8fb0f0" stroke-width="2" opacity=".5"/></svg></div><div class="in"><small>2026 · 농구</small><b>한마음 농구대회</b><span>대회 현장 지원</span></div></div>
+    <div class="rec"><div class="ph" aria-hidden="true"><svg viewBox="0 0 160 100" fill="none"><rect x="4" y="4" width="152" height="92" rx="4" stroke="#8fb0f0" stroke-width="2" opacity=".5"/><path d="M80 4V96" stroke="#8fb0f0" stroke-width="2" opacity=".5"/><circle cx="80" cy="50" r="16" stroke="#8fb0f0" stroke-width="2" opacity=".5"/><path d="M4 30H30V70H4M156 30H130V70H156" stroke="#8fb0f0" stroke-width="2" opacity=".5"/></svg></div><div class="in"><small>2026 · 농구</small><b>태백 농구대회</b><span>대회 현장 지원</span></div></div>
+  </div>
+  <p class="vnote">대회 현장 지원은 <span class="nw">대회 일정과 장소,</span> <span class="nw">종목과 선수 수를</span> 알려 주시면 <span class="nw">지원 범위와 인원을 협의합니다.</span> <a href="tel:010-3594-1455" style="color:var(--accent);font-weight:700;white-space:nowrap">대회 현장 지원 문의 →</a></p>
 </div></section>
 
 <section class="values" id="promise" style="background:var(--gray)"><div class="wrap">
@@ -523,7 +553,7 @@ nav .cta{white-space:nowrap;flex-shrink:0}
   <div class="cta-grid">
     <a href="https://map.naver.com/p/entry/place/2088505203?placePath=%2Fticket" target="_blank" rel="noopener">네이버 예약 · 상담</a>
     <a href="programs.html#p2">재활 및 케어 프로그램 보기</a>
-    <a href="tel:010-3594-1455">팀 · 기관 단체 문의</a>
+    <a href="tel:010-3594-1455">팀 · 대회 현장 지원 문의</a>
   </div>
   <div class="cinfo">
     <span>대표번호 <b><a href="tel:033-735-0302">033-735-0302</a></b></span>
