@@ -320,6 +320,18 @@ h3{font-weight:600!important;letter-spacing:-.3px!important}
 span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing:inherit!important;color:inherit!important;margin:0!important;padding:0!important;background:none!important;border:0!important}
 .mbr{display:none}
 @media (max-width:520px){.mbr{display:inline}span.psep{display:none!important}.proof small{font-size:12px;letter-spacing:-.2px}}
+
+/* device panels in place of photo placeholders; empty case boxes hidden (2026-12-11) */
+.cases{display:none!important} /* 동의받은 전후 사례가 생기면 이 줄 삭제 */
+.eqm figure.dev{position:relative;display:flex;flex-direction:column;justify-content:flex-end;background:radial-gradient(90% 80% at 88% 8%,rgba(64,110,214,.55) 0%,rgba(64,110,214,0) 60%),linear-gradient(155deg,#0f1a33 0%,#1b3373 100%);color:#fff}
+.dev-art{position:absolute;right:5%;top:5%;width:60%;height:auto;z-index:1}
+.dev-in{position:relative;z-index:2;padding:30px 32px 30px}
+.dev-eb{font-family:Paperlogy,"Pretendard Variable",sans-serif;font-weight:600;font-size:11px;letter-spacing:2.4px;color:#9fb6e6}
+.dev-nm{font-family:Paperlogy,"Pretendard Variable",sans-serif;font-weight:700;font-size:38px;letter-spacing:-1px;line-height:1.1;margin-top:10px}
+.dev-ln{font-size:14.5px;color:rgba(255,255,255,.72);margin-top:8px}
+.dev-tags{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin:20px 0 0;padding:0}
+.dev-tags li{font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:30px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#e3ebfb;white-space:nowrap}
+@media (max-width:520px){.dev-in{padding:20px 20px 20px}.dev-nm{font-size:28px;margin-top:6px}.dev-ln{font-size:13px}.dev-tags{margin-top:14px;gap:6px}.dev-tags li{font-size:11.5px;padding:5px 10px}.dev-art{width:42%;top:7%;opacity:.5}}
 </style>
 </head>
 <body>
@@ -387,7 +399,7 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
   <div class="desc"><p>개인의 근기능과 운동 수행 수준에 따라 운동 저항과 움직임 속도를 세밀하게 설정할 수 있는 로봇 기반 스마트 트레이닝 장비입니다.</p><p>다양한 근수축 방식과 저항 조건을 적용하여 일반적인 웨이트 트레이닝에서 구현하기 어려운 정밀한 운동 환경을 제공합니다.</p><p>신체 기능 회복이 필요한 일반 회원부터 높은 수준의 근기능이 요구되는 전문 운동선수까지 개인의 상태와 목적에 맞는 트레이닝이 가능합니다.</p></div>
   <div class="box"><h4>주요 기능</h4><ul class="two"><li>등속성 운동 (Isokinetic)</li><li>등장성 운동 (Isotonic)</li><li>신장성 운동 (Eccentric)</li><li>관절 위치 감각 평가 (JPS)</li><li>스프링 저항 트레이닝</li><li>진동 저항 트레이닝</li><li>개인별 운동 부하 설정</li></ul></div>
   <div class="use"><b>활용 분야</b><div class="chips"><span>근기능 회복</span><span>체형교정 운동</span><span>관절 안정성 훈련</span><span>고유수용성 감각 훈련</span><span>스포츠 재활 및 퍼포먼스</span></div></div>
-</div></article><article class="eq rev" id="gymaware"><div class="eqm"><figure class="main ph"><div><b>GymAware</b><span>실제 장비 · 측정 화면 사진 준비 중</span></div></figure><p class="pnote todo-only"><span class="todo">초안: GymAware 장비 · 측정 화면 사진 받으면 교체</span></p></div><div class="eqt">
+</div></article><article class="eq rev" id="gymaware"><div class="eqm"><figure class="main dev" aria-label="GymAware 소개"><svg class="dev-art" viewBox="0 0 400 220" fill="none" aria-hidden="true"><line x1="10" y1="196" x2="390" y2="196" stroke="#fff" stroke-opacity=".14"/><g stroke="#8fb0f0" stroke-width="2.2" stroke-linecap="round"><path d="M20 196C62 196 70 34 112 34S162 196 204 196"/><path d="M112 196C152 196 162 72 202 72S252 196 292 196" opacity=".62"/><path d="M202 196C242 196 252 108 292 108S342 196 382 196" opacity=".36"/></g></svg><div class="dev-in"><div class="dev-eb">VELOCITY-BASED TRAINING</div><div class="dev-nm">GymAware</div><div class="dev-ln">속도 기반 정밀 웨이트 트레이닝 시스템</div><ul class="dev-tags"><li>운동 속도</li><li>파워</li><li>바벨 이동 궤적</li><li>부하-속도 프로파일</li></ul></div></figure><p class="pnote todo-only"><span class="todo">초안: GymAware 장비 · 측정 화면 사진 받으면 교체</span></p></div><div class="eqt">
   <div class="pno"><b>05</b><span>VELOCITY-BASED TRAINING</span></div>
   <h3>GymAware</h3><p class="ko">속도 기반 정밀 웨이트 트레이닝 시스템</p>
   <p class="tagline">무게뿐만 아니라, 힘을 얼마나 <span class="nw">빠르고 효율적으로</span> 발휘하는지 분석합니다.</p>
@@ -395,7 +407,7 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
   <div class="box"><h4>주요 측정 지표</h4><ul class="two"><li>평균 및 최대 운동 속도 (Velocity)</li><li>파워 (Power)</li><li>바벨 이동 궤적 (Bar Trajectory)</li><li>반복 수행에 따른 속도 손실 (Velocity Loss)</li><li>부하-속도 프로파일 <span class="nw">(Load-Velocity Profile)</span></li></ul></div>
   <div class="use"><b>활용 분야</b><div class="chips"><span>근력 및 파워 향상</span><span>개인별 운동 강도 설정</span><span>훈련 피로도 모니터링</span><span>선수 퍼포먼스 향상</span></div></div>
 </div></article></div></section>
-<section class="cat" id="monitoring"><div class="wrap"><div class="cathd"><span class="cno">03</span><div><div class="eb">MONITORING</div><h2>디지털 통합 관리</h2></div></div><article class="eq" id="bridge"><div class="eqm"><figure class="main ph"><div><b>BridgeAthletic</b><span>실제 장비 · 측정 화면 사진 준비 중</span></div></figure><p class="pnote todo-only"><span class="todo">초안: 앱 화면 캡처(개인정보 가린 것) 받으면 교체</span></p></div><div class="eqt">
+<section class="cat" id="monitoring"><div class="wrap"><div class="cathd"><span class="cno">03</span><div><div class="eb">MONITORING</div><h2>디지털 통합 관리</h2></div></div><article class="eq" id="bridge"><div class="eqm"><figure class="main dev" aria-label="BridgeAthletic 소개"><svg class="dev-art" viewBox="0 0 400 220" fill="none" aria-hidden="true"><rect x="246" y="14" width="118" height="200" rx="18" stroke="#8fb0f0" stroke-width="2.2"/><g stroke="#8fb0f0" stroke-width="2.2" stroke-linecap="round" opacity=".7"><circle cx="270" cy="58" r="7"/><path d="M288 58H342"/><circle cx="270" cy="92" r="7"/><path d="M288 92H332"/><circle cx="270" cy="126" r="7"/><path d="M288 126H338"/><circle cx="270" cy="160" r="7"/><path d="M288 160H324"/></g></svg><div class="dev-in"><div class="dev-eb">DIGITAL TRAINING PLATFORM</div><div class="dev-nm">BridgeAthletic</div><div class="dev-ln">디지털 트레이닝 및 통합 선수 관리 플랫폼</div><ul class="dev-tags"><li>개인별 운동 프로그램</li><li>운동 영상 · 가이드</li><li>수행 기록 관리</li><li>컨디션 모니터링</li></ul></div></figure><p class="pnote todo-only"><span class="todo">초안: 앱 화면 캡처(개인정보 가린 것) 받으면 교체</span></p></div><div class="eqt">
   <div class="pno"><b>06</b><span>DIGITAL TRAINING &amp; ATHLETE MANAGEMENT</span></div>
   <h3>BridgeAthletic</h3><p class="ko">디지털 트레이닝 및 통합 선수 관리 플랫폼</p>
   <p class="tagline">센터에서의 운동이 끝나도 관리는 계속됩니다.</p>

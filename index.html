@@ -488,8 +488,27 @@ footer{border-top:1px solid rgba(255,255,255,.08)}
 span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing:inherit!important;color:inherit!important;margin:0!important;padding:0!important;background:none!important;border:0!important}
 .mbr{display:none}
 @media (max-width:520px){.mbr{display:inline}}
+.facts b{white-space:nowrap}
+@media (max-width:380px){.facts b{font-size:21px}}
 @media (max-width:760px){.cmp th,.cmp td{white-space:nowrap}}
 .cmp td:first-child,.cmp thead th{white-space:nowrap}
+
+/* program grid balance: 7 cards + all-programs tile (2026-12-11) */
+#program a.cta-tile{display:none}
+@media (min-width:901px){
+  #program .cards{grid-template-columns:repeat(2,1fr)}
+  #program a.cta-tile{display:flex;flex-direction:column;align-items:flex-start;background:var(--brand);color:#fff;border-top:0;border-radius:6px;padding:30px 28px 28px}
+  #program a.cta-tile:before,#program a.cta-tile:after{display:none}
+  #program a.cta-tile .eb{color:#a9bfeb;margin:0 0 14px}
+  #program a.cta-tile h3{color:#fff;font-size:21px;line-height:1.4;margin:0}
+  #program a.cta-tile p{color:rgba(255,255,255,.7);font-size:12.5px;line-height:1.5;margin:auto 0 0;padding-top:18px}
+  #program a.cta-tile .arr{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#fff;color:var(--brand);font-weight:800;margin-top:16px;transition:transform .2s}
+  #program a.cta-tile:hover{background:#1d3a78}
+  #program a.cta-tile:hover .arr{transform:translateX(4px)}
+  #program .morebar{display:none}
+}
+@media (min-width:1100px){#program .cards{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:901px){#program a.card{display:flex;flex-direction:column}#program a.card .more{margin-top:auto;align-self:flex-start}#program a.card p{margin-bottom:18px}#program a.cta-tile p{margin-bottom:0}}
 </style>
 </head>
 <body>
@@ -564,6 +583,7 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
     <a class="card" href="programs.html#p5"><div class="num">05</div><div class="no">GROUP</div><h3>그룹 피지컬 트레이닝</h3><p>소규모 선수 그룹 훈련. 함께 하되 수준은 선수마다 맞춥니다.</p><span class="more">자세히 보기 →</span></a>
     <a class="card" href="programs.html#p6"><div class="num">06</div><div class="no">TEAM</div><h3>출장 팀트레이닝</h3><p>팀 훈련장으로 직접 찾아가 선수단 전체의 피지컬을 관리합니다.</p><span class="more">자세히 보기 →</span></a>
     <a class="card" href="programs.html#p7"><div class="num">07</div><div class="no">PARTNERSHIP</div><h3>기관 및 선수단 업무협약</h3><p>학교 · 클럽 · 기관과 정기 측정과 훈련을 이어가는 장기 관리 체계.</p><span class="more">자세히 보기 →</span></a>
+    <a class="card cta-tile" href="programs.html"><div class="eb">ALL PROGRAMS</div><h3>선수트레이닝 프로그램<br>전체 보기</h3><p>※ 의료 행위가 아닌 운동 프로그램입니다.</p><span class="arr" aria-hidden="true">→</span></a>
   </div>
   <div class="morebar"><a class="btn p" href="programs.html">선수트레이닝 프로그램 전체 보기 →</a><small>※ 의료 행위가 아닌 운동 프로그램입니다.</small></div>
 </div></section>
@@ -588,10 +608,10 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
   <div class="rpt">
     <div class="rpt-hd"><div><b>VALD DynaMo · Knee Flexion</b><span>선수 A · 1차 2026.08.04 → 2차 2026.08.14 (약 10일)</span></div><div class="lg"><i class="b0"></i>1차<i class="b1"></i>2차</div></div>
     <div class="kpis">
-      <div><small>최대 근력 · 왼쪽</small><b>321 → 406 N</b><em>+26.5%</em></div>
-      <div><small>최대 근력 · 오른쪽</small><b>240 → 375 N</b><em>+56.3%</em></div>
+      <div><small>최대 근력 · 왼쪽</small><b>321 → <span class="nw">406 N</span></b><em>+26.5%</em></div>
+      <div><small>최대 근력 · 오른쪽</small><b>240 → <span class="nw">375 N</span></b><em>+56.3%</em></div>
       <div><small>좌우 불균형</small><b>25.0% → 7.7%</b><em>−17.3%p</em></div>
-      <div><small>최대 순발력(RFD)</small><b>291 → 745 N/s</b><em>+156%</em></div>
+      <div><small>최대 순발력(RFD)</small><b>291 → <span class="nw">745 N/s</span></b><em>+156%</em></div>
     </div>
     <div class="bars">
       <div class="row"><span>최대 근력 L</span><div class="bw"><i class="b0" style="width:69.8%"></i><i class="b1" style="width:88.3%"></i></div><b>321 / 406 N</b></div>
@@ -615,7 +635,7 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
   <div class="find"><b>분석 결론</b><p>이 팀은 ‘최대 힘이 부족한 팀’이 아니라, 선수마다 좌우로 힘을 쓰는 방식이 다르고 <span class="nw">감속–재가속과</span> 반복 동작에서 힘을 일정하게 내는 능력에 차이가 있는 팀이었습니다. 그래서 무게를 더 드는 훈련보다 아래 순서로 처방했습니다.</p></div>
   <div class="phase">
     <div class="ph-hd"><span>기간</span><span>목표</span><span>메인 트레이닝</span><span>경기 연결</span></div>
-    <div><span class="wk">1–2주</span><b>정렬 · 감속 제어</b><p>싱글레그 스쿼트<span class="nw">(내려가는 구간 강조)</span>, 사이드 런지 감속, <span class="nw">착지 후 정지</span></p><em>옆으로 이동한 뒤 안정적으로 멈추기</em></div>
+    <div><span class="wk">1–2주</span><b>정렬 · 감속 제어</b><p>싱글레그 스쿼트<span class="nw">(내려가는 구간 강조)</span>, 사이드 런지 감속, <span class="nw">착지 후 정지</span></p><em>옆으로 이동한 뒤 <span class="nw">안정적으로 멈추기</span></em></div>
     <div><span class="wk">3–4주</span><b>한쪽 다리 힘 + 탄성 기초</b><p>스플릿 스쿼트, 스텝업 드라이브, <span class="nw">포고 점프, 리듬 홉</span></p><em>스플릿스텝 후 첫발 추진</em></div>
     <div><span class="wk">5–6주</span><b>방향전환 + 재가속</b><p>3–5 m 가속·감속, 45°/90° 컷, <span class="nw">셔플–턴–재가속</span></p><em>제동 → 턴 → 첫 스텝 연결</em></div>
     <div><span class="wk">7주~</span><b>반응 · 경기 전환</b><p>코치 신호 반응, 미러 드릴, 라켓을 든 이동 드릴</p><em>예측하지 못한 공에 반응하기</em></div>
