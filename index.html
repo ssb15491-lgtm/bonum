@@ -509,13 +509,17 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
 }
 @media (min-width:1100px){#program .cards{grid-template-columns:repeat(4,1fr)}}
 @media (min-width:901px){#program a.card{display:flex;flex-direction:column}#program a.card .more{margin-top:auto;align-self:flex-start}#program a.card p{margin-bottom:18px}#program a.cta-tile p{margin-bottom:0}}
+/* nav 5 items (2026-12-11) */
+nav .cta{white-space:nowrap;flex-shrink:0}
+@media (max-width:400px){nav .wrap{gap:8px}nav ul{gap:10px!important}nav ul li a{font-size:13px}nav .cta{padding:8px 11px;font-size:12.5px}}
+@media (max-width:359px){nav .wrap{padding-left:14px;padding-right:14px;gap:6px}nav ul{gap:7px!important}nav ul li a{font-size:12.5px}nav .cta{padding:7px 8px;font-size:12px}}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
   <a href="#" class="logo">본움<span>선수트레이닝센터</span></a>
-  <ul><li><a href="#" class="on">홈</a></li><li><a href="programs.html"><span class="l">선수트레이닝 </span>프로그램</a></li><li><a href="science.html">스포츠과학 장비</a></li></ul>
+  <ul><li><a href="#" class="on">홈</a></li><li><a href="programs.html"><span class="l">선수트레이닝 </span>프로그램</a></li><li><a href="science.html"><span class="l">스포츠과학 </span>장비</a></li><li><a href="stretching.html"><span class="l">패시브 </span>스트레칭</a></li><li><a href="onsite.html"><span class="l">대회 </span>현장<span class="l"> 지원</span></a></li></ul>
   <a href="#team" class="cta"><span class="l">팀 협약 </span>문의</a>
 </div></nav>
 

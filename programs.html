@@ -269,13 +269,17 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
 
 /* sub-nav fits one row on wide screens (2026-12-11) */
 @media (min-width:1200px){.idx .wrap{gap:5px}.idx a{padding:8px 10px;font-size:13px}.idx a i{margin-right:5px}}
+/* nav 5 items (2026-12-11) */
+nav .cta{white-space:nowrap;flex-shrink:0}
+@media (max-width:400px){nav .wrap{gap:8px}nav ul{gap:10px!important}nav ul li a{font-size:13px}nav .cta{padding:8px 11px;font-size:12.5px}}
+@media (max-width:359px){nav .wrap{padding-left:14px;padding-right:14px;gap:6px}nav ul{gap:7px!important}nav ul li a{font-size:12.5px}nav .cta{padding:7px 8px;font-size:12px}}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
   <a href="index.html" class="logo">본움<span>선수트레이닝센터</span></a>
-  <ul><li><a href="index.html">홈</a></li><li><a href="programs.html" class="on"><span class="l">선수트레이닝 </span>프로그램</a></li><li><a href="science.html">스포츠과학 장비</a></li></ul>
+  <ul><li><a href="index.html">홈</a></li><li><a href="programs.html" class="on"><span class="l">선수트레이닝 </span>프로그램</a></li><li><a href="science.html"><span class="l">스포츠과학 </span>장비</a></li><li><a href="stretching.html"><span class="l">패시브 </span>스트레칭</a></li><li><a href="onsite.html"><span class="l">대회 </span>현장<span class="l"> 지원</span></a></li></ul>
   <a href="https://map.naver.com/p/entry/place/2088505203?placePath=%2Fticket" class="cta" target="_blank" rel="noopener"><span class="l">네이버 </span>예약 · 상담</a>
 </div></nav>
 
