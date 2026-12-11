@@ -421,17 +421,21 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
 .rec span{display:block;font-size:13.5px;color:var(--sub);margin-top:4px}
 @media (max-width:960px){.recs{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.onsite .jobs{grid-template-columns:1fr;gap:12px}.onsite .job{padding:22px 20px 20px}.rech{margin-top:52px}.rech b{font-size:22px}.recs{gap:10px}.rec .in{padding:12px 12px 14px}.rec b{font-size:14.5px}.rec span{font-size:12.5px}}
+/* standalone page nav (2026-12-11) */
+nav ul li a{white-space:nowrap}
+nav .cta{white-space:nowrap;flex-shrink:0}
+@media (max-width:374px){nav .wrap{gap:8px}nav ul{gap:10px!important}nav ul li a{font-size:12.5px}nav .cta{padding:8px 10px;font-size:12px}}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
-  <a href="index.html" class="logo">본움<span>선수트레이닝센터</span></a>
-  <ul><li><a href="index.html">홈</a></li><li><a href="programs.html"><span class="l">선수트레이닝 </span>프로그램</a></li><li><a href="science.html">스포츠과학 장비</a></li></ul>
+  <a href="#top" class="logo">본움<span>선수트레이닝센터</span></a>
+  <ul><li><a href="#top" class="on" data-s="top">패시브 스트레칭</a></li><li><a href="#onsite" data-s="onsite">대회 현장 지원</a></li></ul>
   <a href="https://map.naver.com/p/entry/place/2088505203?placePath=%2Fticket" class="cta" target="_blank" rel="noopener"><span class="l">네이버 </span>예약 · 상담</a>
 </div></nav>
 
-<header class="hero sci"><div class="wrap"><div class="htxt">
+<header class="hero sci" id="top"><div class="wrap"><div class="htxt">
   <div class="eb">PASSIVE STRETCHING CONDITIONING</div>
   <div class="bar"></div>
   <h1>벤치에서 기다리던 시간,<br><em>몸을 관리하는 시간으로.</em></h1>
@@ -566,5 +570,10 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
   <span><b>본움 선수트레이닝센터</b> · 선수 트레이닝 · 유소년 전문 · 원주</span>
   <span>본움의 프로그램은 의학적 진단·치료가 아닌 운동 프로그램입니다. © 2026 BONUM</span>
 </div></footer>
+<script>
+(function(){var a=document.querySelectorAll('nav ul a[data-s]'),o=document.getElementById('onsite');
+function f(){var on=o&&o.getBoundingClientRect().top<window.innerHeight*0.4;a[0].classList.toggle('on',!on);a[1].classList.toggle('on',!!on)}
+window.addEventListener('scroll',f,{passive:true});f()})();
+</script>
 </body>
 </html>
