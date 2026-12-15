@@ -1,4 +1,29 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ssb15491-lgtm.github.io/bonum/sitemap.xml
+# 네이버 · 다음 · 구글 · 빙
+User-agent: Yeti
+User-agent: Daum
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+
+# AI 검색·답변 엔진 — 인용 허용
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: DuckAssistBot
+Allow: /
+
+# AI 요약용 안내문: https://bonum.kr/llms.txt
+Sitemap: https://bonum.kr/sitemap.xml
