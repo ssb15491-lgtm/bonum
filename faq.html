@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>코치진 · 후기 · Q&amp;A — 본움 선수트레이닝센터</title>
-<meta name="description" content="본움 선수트레이닝센터 코치진(김민석 센터장 · 황기환 헤드코치 · 허찬영 선수트레이너), 이용 후기와 자주 묻는 질문. 유소년 선수 훈련 방식, 측정 시간, 학부모 결과 설명, 비용 안내, 운영시간(매일 09:00–22:00)과 주차.">
+<meta name="description" content="본움 선수트레이닝센터 코치진(김민석 센터장 · 황기환 헤드코치 · 허찬영 선수트레이너 · 최상혁 재활트레이너), 이용 후기와 자주 묻는 질문. 유소년 선수 훈련 방식, 측정 시간, 학부모 결과 설명, 비용 안내, 운영시간(매일 09:00–22:00)과 주차.">
 <link rel="canonical" href="https://bonum.kr/faq.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="본움 선수트레이닝센터">
@@ -275,9 +275,12 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
 .pghero{padding:150px 0 70px;background:var(--brand);color:#fff}
 .pghero.coach-bg{background:linear-gradient(90deg,rgba(26,52,112,.96) 0%,rgba(35,69,143,.86) 45%,rgba(35,69,143,.25) 100%),url(img/og_coach_v2.jpg) right center/cover no-repeat,var(--brand)}
 @media(max-width:760px){.pghero.coach-bg{background:linear-gradient(180deg,rgba(26,52,112,.78),rgba(26,52,112,.94)),url(img/og_coach_v2.jpg) 70% center/cover no-repeat,var(--brand)}}
+
 .pghero h1{max-width:520px;text-wrap:balance;font-size:clamp(28px,3.8vw,42px);font-weight:700;letter-spacing:-.4px;line-height:1.3;margin-top:14px}
 .pghero p{color:rgba(255,255,255,.78);margin-top:14px;font-size:17px}
 .pghero .eb{color:var(--brand-l)}
+.pghero .nw{white-space:nowrap}
+.pghero.coach-bg h1{max-width:none}
 .pgidx{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
 .pgidx a{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 18px;font-size:14.5px;font-weight:700;color:#fff}
 .pgidx a:hover{background:rgba(255,255,255,.1)}
@@ -289,7 +292,7 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
 .faq summary:after{content:"+";color:var(--accent);font-size:22px;line-height:1}
 .faq details[open] summary:after{content:"–"}
 .faq p{margin-top:12px;color:var(--sub);font-size:15.5px;line-height:1.75}
-.co-cards{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.co-cards{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .co-card{border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
 .co-card img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:var(--tint)}
 .co-body{padding:22px 22px 24px}
@@ -303,7 +306,7 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
 .co-body li:before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;border-radius:2px;background:var(--accent)}
 .co-body li.now{color:var(--ink);font-weight:600}
 .co-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--accent);list-style:none}.co-more summary::-webkit-details-marker{display:none}.co-more summary:after{content:" +"}.co-more[open] summary:after{content:" −"}
-@media(max-width:960px){.co-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:1100px){.co-cards{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.co-cards{grid-template-columns:1fr}}
 .rv-cards{margin-top:40px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .rv-card{display:block;border:1px solid var(--line);border-radius:16px;background:#fff;padding:24px 26px;transition:.2s}
@@ -322,6 +325,7 @@ span.nw,span.psep{display:inline!important;font:inherit!important;letter-spacing
 nav ul .m{display:none}
 @media (max-width:960px){nav ul .m{display:inline}nav ul{gap:12px!important}nav ul li a{white-space:nowrap}}
 </style>
+<style>@media (max-width:370px){nav .cta{white-space:nowrap!important;padding:8px 10px!important;font-size:12.5px!important}nav ul{gap:8px!important}nav ul li a{font-size:13.5px!important}}</style>
 </head>
 <body>
 
@@ -333,8 +337,8 @@ nav ul .m{display:none}
 
 <header class="pghero coach-bg"><div class="wrap">
   <div class="eb">COACHES · REVIEWS · Q&amp;A</div>
-  <h1>누가 지도하는지, 먼저 다녀 본 분들은 어땠는지</h1>
-  <p>본움 코치진과 선수 · 학부모 · 지도자분들이 남긴 네이버 후기, 처음 오시기 전에 궁금해하시는 질문을 모았습니다.</p>
+  <h1><span class="nw">검증된 코치진,</span><br><span class="nw">직접 경험한 분들의 후기</span></h1>
+  <p><span class="nw">선수 · 학부모 · 지도자분들의 네이버 후기와</span> <span class="nw">상담 때 가장 많이 받는 질문을 정리했습니다.</span></p>
   <div class="pgidx"><a href="#coaches">코치진</a><a href="#reviews">후기</a><a href="#faq">Q&amp;A</a></div>
 </div></header>
 
@@ -368,6 +372,15 @@ nav ul .m{display:none}
         <h3>허찬영<small>선수트레이너</small></h3>
         <p class="co-intro">축구 · 야구 · 레슬링 · 유도 · 육상 현장의 피지컬 테스트 경험을 바탕으로, VALD 측정으로 속도 · 반응 · 안정성을 보고 훈련을 설계합니다.</p>
         <details class="co-more"><summary>경력 · 자격 글로 보기</summary><h4>경력</h4><ul><li class="now">현 본움 선수트레이닝 센터 선수트레이너</li><li>전 함안BC 트레이너</li><li>전 리더스FC U-12 피지컬 코치</li><li>전 SSL 올림픽점 코치</li><li>전 K리그 유스팀 피지컬 테스트 팀</li><li>전 U-20 육상 국가대표 피지컬 테스트 팀</li></ul><h4>자격 · 교육</h4><ul><li>KFA 축구지도자 D</li><li>생활스포츠지도사 2급 (축구)</li><li>KFPF 대한축구피지컬코치</li><li>SSL Velocity Based Training</li><li>Speed Science 101</li><li>SSL Vestibular, Visual Training</li><li>RPR Reflexive Performance Reset</li><li>STC Professional, Advanced, Rehab</li><li>DST Dynamic Stability Training</li><li>PNP Dynamic Neuromuscular Power</li><li>Muscle Imbalance Practical Lv.1</li><li>Motor Control Basic Training</li></ul></details>
+      </div>
+    </div>
+    <div class="co-card">
+      <img src="img/coaches/choi_sanghyuk_profile.jpg" alt="최상혁 재활트레이너" loading="lazy" width="900" height="900">
+      <div class="co-body">
+        <div class="co-role">Rehabilitation Trainer</div>
+        <h3>최상혁<small>재활트레이너</small></h3>
+        <p class="co-intro">물리치료사로 병원 현장에서 일한 경험을 바탕으로, 부상 뒤 운동으로 돌아가는 단계를 맞춰 지도합니다.</p>
+        <details class="co-more"><summary>경력 · 자격 글로 보기</summary><h4>경력</h4><ul><li class="now">현 본움 운동재활센터 재활트레이너</li><li class="now">현 대한정형도수물리치료학회(KAOMPT) 강원지부 총무이사</li><li class="now">현 대한정형도수물리치료학회(KAOMPT) 실습강사</li><li class="now">현 대한방문재활산업협회 강원지부 부회장</li><li class="now">현 상지대학교 부속한방병원</li><li>전 원주성모병원 물리치료사 (2023–2026)</li><li>전 상지대학교 부속한방병원 (2021–2022)</li></ul><h4>자격 · 교육</h4><ul><li>전문도수물리치료사 OCS</li><li>방문운동전문지도사</li><li>노인운동전문가 1급</li><li>운동처방전문가 1급</li><li>대한정형도수물리치료학회(KAOMPT) 400시간 이수</li><li>대한고유수용성신경근촉진법학회(PNF) LEVEL 4 이수</li><li>대한필프룰리치료학회 기본과정 이수</li><li>대한방문재활산업협회 4기 이수</li></ul></details>
       </div>
     </div>
   </div>
